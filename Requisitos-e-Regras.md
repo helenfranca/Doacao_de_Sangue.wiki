@@ -3,7 +3,7 @@
 #### Tipo de Requisitos<br>
 
 | Funcionais | Prioridades (MoSCoW)|
-|---------|---------|---------|
+|---------|---------|
 | O sistema deve notificar ao possível doador o hemocentro mais próximo para a doação |    M     |
 | O sistema deve permitir ao possível doador deve realizar cadastro com dados básicos como nome completo, data de nascimento, email, sexo, tipo e fator sanguíneo, peso, se já realizou alguma doação e quando foi a última vez, já fez transfusão de sangue e há quanto tempo, se já teve alguma das doenças que impossibilita a doação (Malária, HIV, Hepatite B e/ou C), se já usou droga ilícita injetável |    M     |
 | O sistema deve permitir o administrador cadastrar o hemocentro |    M     |
@@ -22,14 +22,14 @@
 |         |         |
 
 | Não Funcionais | Prioridades (MoSCoW)|Categoria|
-|---------|---------|
+|---------|---------|---------|
 | O possível doador deverá ser notificado por meio de web push notification / push notification / email.|   S    |Usabilidade|
 | O sistema deve funcionar em plataformas web responsivo (Google Chrome 52 ou superior)    |    S    |Portabilidade|
 | O sistema deve ser integrado com o serviço de mapas (Ex: Google Maps)      |    S    | Usabilidade |
 | Os dados devem ser confidenciais |    S     | Segurança |
 | O sistema deve realizar autenticação do usuário  |    S     | Segurança |
-|       |    S     | |
-|       |    S     | |
+|       |         | |
+|       |         | |
 
 
 | Regras de Negócio |
