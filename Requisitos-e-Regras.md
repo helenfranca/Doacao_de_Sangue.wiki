@@ -7,7 +7,7 @@
 | O sistema deve notificar ao possível doador o hemocentro mais próximo para a doação |    M     |
 | O sistema deve permitir ao possível doador deve realizar cadastro com dados básicos como nome completo, data de nascimento, email, sexo, tipo e fator sanguíneo, peso, se já realizou alguma doação e quando foi a última vez, já fez transfusão de sangue e há quanto tempo, se já teve alguma das doenças que impossibilita a doação (Malária, HIV, Hepatite B e/ou C), se já usou droga ilícita injetável |    M     |
 | O sistema deve permitir o administrador cadastrar o hemocentro (email, nome, telefone, endereço, capacidade do banco de sangue, cnpj, horários e dias de funcionamento) |    M     |
-| O sistema deve permitir o reconhecimento/confirmação da doação |     S    |
+| O sistema deve validar a doação de um usuário |    M     |
 | O sistema deve permitir o possível doador pesquisar o hemocentro mais próximo      |    C    |
 | O sistema deve informar quando o possível doador está apto para doar |    S     |
 | O possível doador deve permitir que o sistema tenha acesso a sua localização (GPS) |    M    |
@@ -16,6 +16,8 @@
 | O sistema deve informar ao possível doador os impedimentos temporários para a doação |    S     |
 | O sistema deve informar ao possível doador os impedimentos definitivos para a doação |    S     |
 | O sistema deve calcular o prazo para próxima doação |    C     |
+| O sistema deve ser capaz de receber doações de usuários |    M     |
+| O sistema deve validar pagamentos via cartão de crédito |    M     |
 | O sistema deve permitir ao hemocentro atualizar as informações do banco de sangue |    M     |
 |         |         |
 | Monetização (PicPay)/Parceiros|         |
@@ -26,7 +28,9 @@
 | O possível doador deverá ser notificado por meio de web push notification / push notification / email.|   S    |Usabilidade|
 | O sistema deve funcionar em plataformas web responsivo (Google Chrome 52 ou superior)    |    S    |Portabilidade|
 | O sistema deve ser integrado com o serviço de mapas (Ex: Google Maps)      |    S    | Usabilidade |
+| O sistema deve ser de fácil usabilidade até para os mais leigos, permitindo a rápida execução de tarefas e à redução de erros no uso do sistema.      |    M    | Usabilidade |
 | Os dados devem ser confidenciais |    S     | Segurança |
+| O sistema deve se manter disponível para uso a todo momento para efetuar um serviço solicitado por algum usuário |    M     | Disponibilidade| |
 | O sistema deve realizar autenticação do usuário  |    S     | Segurança |
 |       |         | |
 |       |         | |
