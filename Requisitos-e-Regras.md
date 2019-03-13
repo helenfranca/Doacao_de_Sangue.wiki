@@ -40,6 +40,7 @@
 |---------|
 | O doador só poderá repetir a doação a cada 60 dias para homens e 90 dias para mulher. Entretanto, recomenda-se que o homem doe até 4 vezes por ano e a mulher até 3 vezes por ano.|
 | O possível doador deve ter no mínimo de 50kg.|
+| Uma pessoa pode ter apenas uma conta registrada com seu CPF |
 | O possível doador deve ter idade entre 16 e 69 anos, desde que a primeira doação tenha sido feita até 60 anos.|
 | O possível doador não pode ter passado por um quadro de hepatite após os 11 anos de idade   |
 | O possível doador não pode ter evidência clínica ou laboratorial das seguintes doenças transmissíveis pelo sangue:  Hepatites B e C, AIDS (vírus HIV), doenças associadas aos vírus HTLV I e II e Doença de Chagas |
