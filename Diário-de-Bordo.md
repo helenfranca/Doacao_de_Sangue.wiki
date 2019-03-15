@@ -1,19 +1,19 @@
 # Semana 1
-Guilherme:
-O que fez?
-Ideias de temas para o projeto
-Quais foram impedimentos?
-Nenhum
-O que vai fazer?
-Pesquisar ferramentas para desenvolvimento do trabalho
-
-Helen:
-O que fez?
-Decidimos o tema do projeto
-Quais foram impedimentos?
-Falta de criatividade
-O que vai fazer?
-Dar sequência às atividades do trabalho
+Guilherme:<br>
+O que fez?<br>
+Ideias de temas para o projeto<br>
+Quais foram impedimentos?<br>
+Nenhum<br>
+O que vai fazer?<br>
+Pesquisar ferramentas para desenvolvimento do trabalho<br>
+<br>
+Helen:<br>
+O que fez?<br>
+Decidimos o tema do projeto<br>
+Quais foram impedimentos?<br>
+Falta de criatividade<br>
+O que vai fazer?<br>
+Dar sequência às atividades do trabalho<br>
 
 Landerson:
 O que fez?
