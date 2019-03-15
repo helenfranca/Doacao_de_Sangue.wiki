@@ -1,4 +1,4 @@
-Semana 1
+# Semana 1
 Guilherme:
 O que fez?
 Ideias de temas para o projeto
@@ -6,6 +6,7 @@ Quais foram impedimentos?
 Nenhum
 O que vai fazer?
 Pesquisar ferramentas para desenvolvimento do trabalho
+
 Helen:
 O que fez?
 Decidimos o tema do projeto
@@ -29,7 +30,8 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
-Semana 2
+
+# Semana 2
 Guilherme:
 O que fez?
 Manutenção nos requisitos funcionais e não funcionais
@@ -38,6 +40,7 @@ Falta de tempo devido a imprevistos médicos.
 O que vai fazer?
 Pesquisar ferramentas para desenvolvimento do trabalho
 Melhorar os requisitos funcionais/não funcionais do sistema.
+
 Helen:
 O que fez?
 Criei o repositório do projeto no GitHub
@@ -64,7 +67,9 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
-Semana 3 - Carnaval
+
+#Semana 3 - Carnaval
+
 Guilherme:
 O que fez?
 Null
@@ -72,6 +77,7 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
+
 Helen:
 O que fez?
 Montei o Canvas de Aquecimento junto com a equipe
@@ -95,7 +101,9 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
-Semana 4
+
+# Semana 4
+
 Guilherme:
 O que fez?
 Início do desenvolvimento do WBS, do cronograma, da estimativa de recursos e do plano de riscos.
@@ -103,6 +111,7 @@ Quais foram impedimentos?
 Falta de tempo durante as aulas.
 O que vai fazer?
 Desenvolver o WBS.
+
 Helen:
 O que fez?
 Null
@@ -126,7 +135,9 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
-Semana 5
+
+#Semana 5
+
 Guilherme:
 O que fez?
 Null
@@ -134,6 +145,7 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
+
 Helen:
 O que fez?
 Null
@@ -157,7 +169,9 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
-Semana 6
+
+#Semana 6
+
 Guilherme:
 O que fez?
 Null
@@ -165,6 +179,7 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
+
 Helen:
 O que fez?
 Null
@@ -188,7 +203,9 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
-Semana 7
+
+# Semana 7
+
 Guilherme:
 O que fez?
 Null
@@ -196,6 +213,7 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
+
 Helen:
 O que fez?
 Null
@@ -219,7 +237,9 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
-Semana 8
+
+# Semana 8
+
 Guilherme:
 O que fez?
 Null
@@ -227,6 +247,7 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
+
 Helen:
 O que fez?
 Null
@@ -250,7 +271,9 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
-Semana 9
+
+# Semana 9
+
 Guilherme:
 O que fez?
 Null
@@ -258,6 +281,7 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
+
 Helen:
 O que fez?
 Null
@@ -281,7 +305,9 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
-Semana 10
+
+# Semana 10
+
 Guilherme:
 O que fez?
 Null
@@ -289,6 +315,7 @@ Quais foram impedimentos?
 Null
 O que vai fazer?
 Null
+
 Helen:
 O que fez?
 Null
