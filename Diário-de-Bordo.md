@@ -1,12 +1,14 @@
 # Semana 1
 **Guilherme:**<br>
-O que fez?<br>
-Ideias de temas para o projeto<br>
-Quais foram impedimentos?<br>
-Nenhum<br>
-O que vai fazer?<br>
-Pesquisar ferramentas para desenvolvimento do trabalho<br>
+1. O que fez?<br>
+2. Ideias de temas para o projeto<br>
+3. Quais foram impedimentos?<br>
+4. Nenhum<br>
+5. O que vai fazer?<br>
+6. Pesquisar ferramentas para desenvolvimento do trabalho<br>
+
 <br>
+
 **Helen:**<br>
 O que fez?<br>
 Decidimos o tema do projeto<br>
@@ -32,15 +34,17 @@ O que vai fazer?<br>
 Null<br>
 <br>
 # Semana 2
-Guilherme:<br>
-O que fez?<br>
-Manutenção nos requisitos funcionais e não funcionais<br>
-Quais foram impedimentos?<br>
-Falta de tempo devido a imprevistos médicos.<br>
-O que vai fazer?<br>
-Pesquisar ferramentas para desenvolvimento do trabalho<br>
-Melhorar os requisitos funcionais/não funcionais do sistema.<br>
+
+**Guilherme**:<br>
+1. O que fez?<br>
+2. Manutenção nos requisitos funcionais e não funcionais<br>
+3. Quais foram impedimentos?<br>
+4. Falta de tempo devido a imprevistos médicos.<br>
+5. O que vai fazer?<br>
+6. Pesquisar ferramentas para desenvolvimento do trabalho;Melhorar os requisitos funcionais/não funcionais do sistema e regras de negócio.<br>
+
 <br>
+
 Helen:<br>
 O que fez?<br>
 Criei o repositório do projeto no GitHub<br>
@@ -70,7 +74,7 @@ Null<br>
 <br>
 #Semana 3 - Carnaval
 
-Guilherme:<br>
+**Guilherme**:<br>
 O que fez?<br>
 Null<br>
 Quais foram impedimentos?<br>
@@ -104,7 +108,7 @@ Null<br>
 <br>
 # Semana 4
 
-Guilherme:<br>
+**Guilherme**:<br>
 O que fez?<br>
 Início do desenvolvimento do WBS, do cronograma, da estimativa de recursos e do plano de riscos.<br>
 Quais foram impedimentos?<br>
@@ -138,14 +142,16 @@ Null<br>
 <br>
 #Semana 5
 
-Guilherme:<br>
+**Guilherme:**<br>
 O que fez?<br>
-Null<br>
+Conclui o desenvolvimento do WBS; importei o "Diário de bordo" para o github.<br>
 Quais foram impedimentos?<br>
-Null<br>
+Nenhum<br>
 O que vai fazer?<br>
-Null<br>
+WBS e melhorias no github<br>
+
 <br>
+
 Helen:<br>
 O que fez?<br>
 Null<br>
@@ -172,14 +178,16 @@ Null<br>
 <br>
 #Semana 6
 
-Guilherme:<br>
-O que fez?<br>
-Null<br>
-Quais foram impedimentos?<br>
-Null<br>
-O que vai fazer?<br>
-Null<br>
+**Guilherme:**<br>
+1. *O que fez?<br>
+2. Null<br>
+3. Quais foram impedimentos?<br>
+4. Null<br>
+5. O que vai fazer?<br>
+6. Definir recursos; Definir Cronogramas.<br>
+
 <br>
+
 Helen:<br>
 O que fez?<br>
 Null<br>
