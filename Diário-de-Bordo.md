@@ -1,5 +1,5 @@
 # Semana 1
- **Guilherme:<br> **
+**Guilherme:**<br>
 O que fez?<br>
 Ideias de temas para o projeto<br>
 Quais foram impedimentos?<br>
@@ -7,7 +7,7 @@ Nenhum<br>
 O que vai fazer?<br>
 Pesquisar ferramentas para desenvolvimento do trabalho<br>
 <br>
-Helen:<br>
+**Helen:**<br>
 O que fez?<br>
 Decidimos o tema do projeto<br>
 Quais foram impedimentos?<br>
@@ -15,7 +15,7 @@ Falta de criatividade<br>
 O que vai fazer?<br>
 Dar sequência às atividades do trabalho<br>
 <br>
-Landerson:<br>
+**Landerson:**<br>
 O que fez?<br>
 Null<br>
 Quais foram impedimentos?<br>
@@ -23,7 +23,7 @@ Null<br>
 O que vai fazer?<br>
 Null<br>
 <br>
-Maria Luiza:<br>
+**Maria Luiza:**<br>
 O que fez?<br>
 Null<br>
 Quais foram impedimentos?<br>
