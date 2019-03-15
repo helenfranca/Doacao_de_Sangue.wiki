@@ -1,5 +1,5 @@
 # Semana 1
-Guilherme:<br>
+ **Guilherme:<br> **
 O que fez?<br>
 Ideias de temas para o projeto<br>
 Quais foram impedimentos?<br>
