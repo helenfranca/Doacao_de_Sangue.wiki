@@ -2,6 +2,10 @@
 ### Criação da WBS
 ![](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/WBS%20-%2001.jpg)
 
+### Cronograma
+
+
+
 ### Listagem de recursos
  - Humanos: <br>
    * Equipe de Desenvolvimento - Guilherme, Helen, Landerson e Maria Luiza 
@@ -34,10 +38,3 @@
 |  |   |   |   |   | |
 |  |   |   |   |   | |
 
-### Cronograma
-
-| | | | | |  |
-|---|---|---|---|---|---|
-|  |   |   |   |   | |
-|  |   |   |   |   | |
-|  |   |   |   |   | |
