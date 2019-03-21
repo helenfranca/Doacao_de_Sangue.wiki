@@ -1,6 +1,6 @@
 ## Definição de escopo
 ### Criação da WBS
-![](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/WBS%20-%2001.jpg)
+![](https://github.com/helenfranca/Doacao_de_Sangue/blob/df0991047e70517764a389fb9d1ee96794884eff/Imagens/WBS%20-%2001.jpg)
 
 ### Cronograma
 
@@ -20,6 +20,7 @@
  - Software: <br>
    * JavaScript, HTML, CSS
    * PWA - Web Progressive App
+   * Apresentações Google
 
 
 ### Gerenciamento de riscos
