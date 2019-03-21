@@ -1,21 +1,23 @@
 ## Definição de escopo
-### Criação da WBS
+Eis aqui uma descrição do escopo do projeto.
+
+![Project Model Canvas do projeto.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/PMC.png)
+
+### Estrutura Analítica do Projeto
 ![](https://github.com/helenfranca/Doacao_de_Sangue/blob/df0991047e70517764a389fb9d1ee96794884eff/Imagens/WBS%20-%2001.jpg)
 
 ### Cronograma
 
 
 
-### Listagem de recursos
+### Recursos necessários
  - Humanos: <br>
    * Equipe de Desenvolvimento - Guilherme, Helen, Landerson e Maria Luiza 
    * Equipe de Consultores - Professores Felipe, Fabiano e Rodrigo Calhau
    * Membros do hemocentro
-  
 
  - Hardware: <br>
    * Computador - Processador Intel corei3 / Windows 7 - Ubuntu / 4GB RAM
- 
 
  - Software: <br>
    * JavaScript, HTML, CSS
