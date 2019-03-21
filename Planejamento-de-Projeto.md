@@ -1,10 +1,14 @@
 ## Definição de escopo
 Eis aqui uma descrição do escopo do projeto.
 
+### Project Model Canvas do projeto
 ![Project Model Canvas do projeto.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/PMC.png)
 
 ### Estrutura Analítica do Projeto
 ![](https://github.com/helenfranca/Doacao_de_Sangue/blob/df0991047e70517764a389fb9d1ee96794884eff/Imagens/WBS%20-%2001.jpg)
+
+### Business Model Canvas do projeto
+![Business Model Canvas do projeto.](https://raw.githubusercontent.com/helenfranca/Doacao_de_Sangue/master/Imagens/BMC.jpg)
 
 ### Cronograma
 
