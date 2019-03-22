@@ -44,3 +44,8 @@ Eis aqui uma descrição do escopo do projeto.
 |  |   |   |   |   | |
 |  |   |   |   |   | |
 
+### Frameworks
+ * [Nestjs](https://docs.nestjs.com/)
+ * [TypeORM](https://typeorm.io/#/)
+ * [Nodejs](https://nodejs.org/en/)
+
