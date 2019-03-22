@@ -39,7 +39,6 @@ Eis aqui uma descrição do escopo do projeto.
 | Membro do grupo desistir | 0,3 | 5 | 1,5 | Estar comprometido com o projeto | Se adequar a nova realidade |
 | Membro do grupo adoecer | 0,3  | 4 | 1,2  | Cuidar da saúde | Se adequar a nova realidade |
 | Dificuldade no uso da tecnologia | 0,4 | 4 | 1,6  | Estudar a tecnologia | Estudar nova tecnologia |
-| Problemas na hospedagem | ? | ? | ? | ? | ? |
 | Não adesão do hemocentro | 0,5 | 5 | 2,5 | Expor a necessidade da colaboração | Mudar a abordagem para coleta dos dados |
 |  |   |   |   |   | |
 |  |   |   |   |   | |
