@@ -37,9 +37,9 @@
 
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme|Conclui o desenvolvimento do WBS; importei o "Diário de bordo" para o github.|Nenhum|WBS e melhorias no github|
-|Helen|WBS|Nenhum|Atividades para a primeira entrega de DW|
-|Landerson|Organização da docuentação do projeto|Nenhum|Estudar a metodologia de desenvolvimento de software PWA|
+**|Guilherme|Conclui o desenvolvimento do WBS; importei o "Diário de bordo" para o github.|Nenhum|WBS e melhorias no github|**
+|Helen|Levantamento de recursos, Planejamento de riscos, Diagrama de Classes, Inclusão da documentação de apoio das tecnologias|Nenhum|Conversar com o Paulo, Refatorar as atividades realizadas para o novo escopo do projeto|
+|Landerson|Organização da documentação do projeto|Nenhum|Estudar a metodologia de desenvolvimento de software PWA, Refatorar as atividades realizadas para o novo escopo do projeto|
 |Maria Luiza|Levantamento de recursos, Planejamento de riscos, Organização do trello com as atividades do projeto, Criação das telas da loja virtual, Cronograma|Nenhum|Refatorar as atividades realizadas para o novo escopo do projeto, Estudar as tecnologias levantadas durante a semana (html, java script, nodejs, TypeORM, nest)|
 
 # Semana 6
