@@ -31,7 +31,7 @@
 |Guilherme|Início do desenvolvimento do WBS, do cronograma, da estimativa de recursos e do plano de riscos.|Falta de tempo durante as aulas.|Desenvolver o WBS.|
 |Helen||||
 |Landerson|Criação da WBS do projeto, planejamento de riscos.|Nenhum|Dar continuidade a criação da WBS.|
-|Maria Luiza|Criação da WBS|Falta de tempo|Planejamento de riscos.|
+|Maria Luiza|Criação da WBS|Falta de tempo|Finalizar as atividades para as entregas na semana 5.|
 
 # Semana 5
 
@@ -40,7 +40,7 @@
 |Guilherme|Conclui o desenvolvimento do WBS; importei o "Diário de bordo" para o github.|Nenhum|WBS e melhorias no github|
 |Helen|WBS|Nenhum|Atividades para a primeira entrega de DW|
 |Landerson|Organização da docuentação do projeto|Nenhum|Estudar a metodologia de desenvolvimento de software PWA|
-|Maria Luiza|Organização da lista de entregas do projeto|||
+|Maria Luiza|Levantamento de recursos, Planejamento de riscos, Organização do trello com as atividades do projeto, Criação das telas da loja virtual, Cronograma|Nenhum|Refatorar as atividades realizadas para o novo escopo do projeto, Estudar as tecnologias levantadas durante a semana (html, java script, nodejs, TypeORM, nest)|
 
 # Semana 6
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
