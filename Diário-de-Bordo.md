@@ -29,7 +29,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Início do desenvolvimento do WBS, do cronograma, da estimativa de recursos e do plano de riscos.|Falta de tempo durante as aulas.|Desenvolver o WBS.|
-|Helen||||
+|Helen|Criação da WBS do projeto, gerenciamento de riscos e levantamento de recursos|Nenhum|Finalizar as atividades|
 |Landerson|Criação da WBS do projeto, planejamento de riscos.|Nenhum|Dar continuidade a criação da WBS.|
 |Maria Luiza|Criação da WBS|Falta de tempo|Finalizar as atividades para as entregas na semana 5.|
 
@@ -46,7 +46,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen||||
+|Helen|Conversei com o Paulo e fiquei de ir ao Hemocentro para definir melhor o escopo geral|Horário para ir ao Hemocentro|Vou ao Hemocentro|
 |Landerson|Definição das tecnologias e ferramentas de desenvolvimento|Falta de conhecimento das ferramentas e tecnologias|Instalação das ferramentas e estudo das tecnologias|
 |Maria Luiza||||
 
