@@ -11,7 +11,7 @@ Eis aqui uma descrição do escopo do projeto.
 ![Business Model Canvas do projeto.](https://raw.githubusercontent.com/helenfranca/Doacao_de_Sangue/master/Imagens/BMC.jpg)
 
 ### Cronograma 
-<a href=https://docs.google.com/spreadsheets/d/1ho4D3PlXLH1i_a44QhCXNpuQ5yslfwcnEMMqI87NheE/edit?usp=drivesdk>Cronograma geral</a>
+<a href=https://docs.google.com/spreadsheets/d/1ho4D3PlXLH1i_a44QhCXNpuQ5yslfwcnEMMqI87NheE/edit?usp=drivesdk>Cronograma-geral</a>
 <br>
 <a href=https://trello.com/b/rQVDnPPM/entrega-1>Trello</a>
 
