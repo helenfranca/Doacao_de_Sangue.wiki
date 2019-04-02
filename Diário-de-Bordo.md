@@ -20,7 +20,7 @@
 
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme||||
+|Guilherme|Estudar tecnlogia front end e preparar o ambiente para o desenvolvimento|Nenhum|Fazer o WBS|
 |Helen|Montei o Canvas de Aquecimento junto com a equipe|Falta de criatividade|Apresentar o Canvas de Aquecimento na próxima aula de DW.|
 |Landerson|Criar canvas do aquecimento|Nenhum|Elaborar WBS|
 |Maria Luiza|Criar canvas do aquecimento|Nenhum|Elaborar WBS|
@@ -45,7 +45,7 @@
 # Semana 6 (24/03 ~ 30/03)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme||||
+|Guilherme|Refatorei o levantamento de recursos e o planejamento se riscos. Além de concluir a preparação do ambiente para o desenvolvimento do front end| Nenhum||
 |Helen|Conversei com o Paulo e fiquei de ir ao Hemocentro para definir melhor o escopo geral|Horário para ir ao Hemocentro|Vou ao Hemocentro|
 |Landerson|Definição das tecnologias e ferramentas de desenvolvimento|Falta de conhecimento das ferramentas e tecnologias|Instalação das ferramentas e estudo das tecnologias|
 |Maria Luiza||||
