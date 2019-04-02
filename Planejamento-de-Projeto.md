@@ -30,6 +30,8 @@ Eis aqui uma descrição do escopo do projeto.
    * PWA - Web Progressive App
    * Apresentações Google
 
+### Canvas de tecnologia
+![Canvas de tecnologia.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Canvas%20de%20tecnologia.png)
 
 ### Gerenciamento de riscos
 | Risco | Probabilidade | Impacto | Exposição | Ações de Mitigação| Ações de Contingência |
