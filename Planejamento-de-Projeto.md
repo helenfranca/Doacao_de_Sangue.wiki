@@ -25,7 +25,7 @@ Eis aqui uma descrição do escopo do projeto.
    * Computador - Processador Intel corei3 / Windows 7 - Ubuntu / 4GB RAM
 
  - Software: <br>
-   * Atom - Release 1.35.1
+   * Atom - Release 1.35.1 / Visual Studio Code
    * JavaScript, HTML, CSS
    * PWA - Web Progressive App
    * Apresentações Google
