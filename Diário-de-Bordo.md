@@ -46,7 +46,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Refatorei o levantamento de recursos e o planejamento se riscos. Além de concluir a preparação do ambiente para o desenvolvimento do front end| Nenhum||
-|Helen|Conversei com o Paulo e fiquei de ir ao Hemocentro para definir melhor o escopo geral|Horário para ir ao Hemocentro|Vou ao Hemocentro|
+|Helen|Conversei com o Paulo e fiquei de ir ao Hemocentro para definir melhor o escopo geral; Acertei com a equipe alguns pontos sobre a gestão dos códigos|Horário para ir ao Hemocentro; Definição das tecnologias e ferramentas de desenvolvimento|Vou ao Hemocentro|
 |Landerson|Definição das tecnologias e ferramentas de desenvolvimento|Falta de conhecimento das ferramentas e tecnologias|Instalação das ferramentas e estudo das tecnologias|
 |Maria Luiza||||
 
@@ -54,7 +54,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen||||
+|Helen|Entrei em contato com o responsável no hemocentro via telefone; Junto com a equipe atualizei o mockup para se encaixar as heurísticas de Nielsen;|A responsável do hemocentro não pôde me atender essa semana| Irei conversar com o Hemocentro na segunda que vem; Projeto Arquitetural; Iniciar o desenvolvimento da loja virtual|
 |Landerson||||
 |Maria Luiza||||
 
