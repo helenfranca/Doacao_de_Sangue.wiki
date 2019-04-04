@@ -54,7 +54,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|Entrei em contato com o responsável no hemocentro via telefone; Junto com a equipe atualizei o mockup para se encaixar as heurísticas de Nielsen;|A responsável do hemocentro não pôde me atender essa semana| Irei conversar com o Hemocentro na segunda que vem; Projeto Arquitetural; Iniciar o desenvolvimento da loja virtual|
+|Helen|Entrei em contato com o responsável no hemocentro via telefone; Junto com a equipe atualizei o mockup da loja Virtual para se encaixar as heurísticas de Nielsen;|A responsável do hemocentro não pôde me atender essa semana| Irei conversar com o Hemocentro na segunda que vem; Projeto Arquitetural; Iniciar o desenvolvimento da loja virtual|
 |Landerson||||
 |Maria Luiza||||
 
