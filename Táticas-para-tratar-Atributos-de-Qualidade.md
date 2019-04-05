@@ -12,9 +12,9 @@
 | Usabilidade | Solução |
 |:---------|:---------:|
 | Inteligibilidade | O sistema seguirá um padrão de interface que permitirá até ao mais leigo entender onde está na aplicação e o que está fazendo |
-| Estética | Os padrões de cores e layout não devem causar estranhamento entre os usuários do sistema|
-| Responsividade | O sistema será responsivo, a ponto de não deixar o usuário esperando muito para que uma ação seja concluída|
-| Proteção contra erros | Ocorrerá uma validação nos campos que o usuário inserir dados, com a finalidade de reduzir o acontecimento de erros e o possível frustramento do usuário|
+| Padrão de cores e layout| Os padrões de cores e layout não devem causar estranhamento entre os usuários do sistema|
+| Responsividade | O sistema será responsivo, deverá se adequar a diferentes tipos de tela|
+| Proteção contra erros | Ocorrerá uma validação nos campos que o usuário inserir dados, com a finalidade de reduzir o acontecimento de erros e o possível frustração do usuário|
 
 | Portabilidade | Solução |
 |:---------|:---------:|
