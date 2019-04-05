@@ -28,7 +28,6 @@
 | O possível doador deverá ser notificado por meio de web push notification / push notification / email.|   S    |Usabilidade|
 | O sistema deve funcionar em plataformas web responsivo (Google Chrome 52 ou superior)    |    S    |Portabilidade|
 | O sistema deve ser integrado com o serviço de mapas (Ex: Google Maps)      |    S    | Usabilidade |
-| O sistema deve ser de fácil usabilidade até para os mais leigos, permitindo a rápida execução de tarefas e à redução de erros no uso do sistema.      |    M    | Usabilidade |
 | Os dados devem ser confidenciais |    S     | Segurança |
 | O sistema deve se manter disponível para uso a todo momento para efetuar um serviço solicitado por algum usuário |    M     | Disponibilidade| |
 | O sistema deve ser tolerante a falhas de processos  |    M     | Confiabilidade |
