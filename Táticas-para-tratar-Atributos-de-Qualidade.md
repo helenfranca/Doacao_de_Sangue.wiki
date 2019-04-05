@@ -15,4 +15,7 @@ Usabilidade:
 - Responsividade -> O sistema será responsivo, a ponto de não deixar o usuário esperando muito para que uma ação seja concluída
 - Proteção contra erros -> Ocorrerá uma validação nos campos que o usuário inserir dados, com a finalidade de reduzir o acontecimento de erros e o possível frustramento do usuário.
 
+Portabilidade: 
+- O sistema deve ser capaz de operar responsivamente em uma plataforma web.
+
 
