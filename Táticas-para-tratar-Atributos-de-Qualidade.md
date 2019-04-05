@@ -1,5 +1,3 @@
-# Táticas para tratar atributos de qualidade :
-
 | Segurança | Solução |
 |:---------:|:---------:|
 | Autenticar Usuários | Senhas com caracteres especiais. Autenticação em duas etapas |
