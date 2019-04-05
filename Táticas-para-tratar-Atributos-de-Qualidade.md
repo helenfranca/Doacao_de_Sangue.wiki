@@ -6,8 +6,8 @@
 
 |Confiabilidade | Solução |
 |:---------|:---------:|
-| "Processo Monitor" | Assim que uma falha em um processo qualquer for detectada, este processo finalizará o processo com erro, e irá criar uma nova instância do mesmo|
-| "Remoção do serviço" | Ao detectar um componente que mostra sinais de que irá falhar, este componente será removido do sistema afim de prevenir a sua indisponibilidade |
+| Processo Monitor | Assim que uma falha em um processo qualquer for detectada, este processo finalizará o processo com erro, e irá criar uma nova instância do mesmo|
+| Remoção do serviço | Ao detectar um componente que mostra sinais de que irá falhar, este componente será removido do sistema afim de prevenir a sua indisponibilidade |
 
 | Usabilidade | Solução |
 |:---------|:---------:|
