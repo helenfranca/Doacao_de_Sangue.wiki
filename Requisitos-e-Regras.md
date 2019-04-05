@@ -31,7 +31,11 @@
 | O sistema deve ser de fácil usabilidade até para os mais leigos, permitindo a rápida execução de tarefas e à redução de erros no uso do sistema.      |    M    | Usabilidade |
 | Os dados devem ser confidenciais |    S     | Segurança |
 | O sistema deve se manter disponível para uso a todo momento para efetuar um serviço solicitado por algum usuário |    M     | Disponibilidade| |
+| O sistema deve ser tolerante a falhas de processos  |    M     | Confiabilidade |
+| O sistema deve manter a integridade dos dados armazenados em seu banco de dados  |    M     | Segurança |
+| O sistema deve se manter disponível  |    M     | Segurança |
 | O sistema deve realizar autenticação do usuário  |    S     | Segurança |
+| O sistema deve ser de simples navegação para até o mais leigo dos usuários  |    M     | Usabilidade |
 |       |         | |
 |       |         | |
 
