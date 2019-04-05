@@ -4,6 +4,6 @@ Neste documento contém os links de integração do projeto
 
 #### Git - Códigos:
 - App - Back-end:
-- App - Back-end:
+- App - Front-end:
 - Loja Virtual - Back-end:
 - Loja Virtual - Front-end:
