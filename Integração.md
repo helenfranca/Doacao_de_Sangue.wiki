@@ -7,8 +7,8 @@ Neste documento contém os links de integração do projeto
 - [Loja Virtual - Back-end](https://github.com/LandsAlexandre/Loja-Virtual---Back-end)
 - [Loja Virtual - Front-end](https://github.com/GuilhermeBMaciel/Loja-Virtual_Front-end)
 
-#### [Travis](https://travis-ci.com/helenfranca/Loja-Virtual---Back-end)
-#### [Sonar](https://sonarcloud.io/dashboard?id=4c9ab85eae889eca3925b9bbca17364d1bba7977)
+#### [Travis CI](https://travis-ci.com/helenfranca/Loja-Virtual---Back-end)
+#### [SonarQube](https://sonarcloud.io/dashboard?id=4c9ab85eae889eca3925b9bbca17364d1bba7977)
 
 ---------------------------------------------------------------------------------------------------------------
 
@@ -20,5 +20,5 @@ Neste documento contém os links de integração do projeto
 - App - Back-end
 - [App - Front-end](https://github.com/GuilhermeBMaciel/App_Front-end)
 
-#### Travis
-#### Sonar
+#### Travis CI
+#### SonarQube
