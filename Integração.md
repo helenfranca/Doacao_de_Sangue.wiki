@@ -1,7 +1,7 @@
 Neste documento contém os links de integração do projeto
 ### Loja Virtual
 
-#### [Taiga - Loja Virtual](https://tree.taiga.io/project/helenfranca-doacao-de-sangue/taskboard/sprint-1-primeira-entrega)
+#### [Taiga](https://tree.taiga.io/project/helenfranca-doacao-de-sangue/taskboard/sprint-1-primeira-entrega)
 
 #### Git - Códigos:
 - [Loja Virtual - Back-end](https://github.com/LandsAlexandre/Loja-Virtual---Back-end)
@@ -14,11 +14,11 @@ Neste documento contém os links de integração do projeto
 
 ### App - Doação de Sangue
 
-#### [Taiga - Loja Virtual]
+#### [Taiga]
 
 #### Git - Códigos:
 - App - Back-end
--[App - Front-end](https://github.com/GuilhermeBMaciel/App_Front-end)
+- [App - Front-end](https://github.com/GuilhermeBMaciel/App_Front-end)
 
-#### [Travis]
-#### [Sonar]
+#### Travis
+#### Sonar
