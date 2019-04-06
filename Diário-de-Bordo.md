@@ -54,7 +54,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Incrementei os atributos de qualidade; Criei as táticas para os atributos de qualidade; Estudo sobre como implementar o front-end|Nenhum|Criar repositório para alocar os dados de código da loja virtual e para o app (serão dois sistemas)|
-|Helen|Entrei em contato com o responsável no hemocentro via telefone; Junto com a equipe atualizei o mockup da loja Virtual para se encaixar as heurísticas de Nielsen;|A responsável do hemocentro não pôde me atender essa semana| Irei conversar com o Hemocentro na segunda que vem; Projeto Arquitetural; Iniciar o desenvolvimento da loja virtual|
+|Helen| Entrei em contato com o responsável no hemocentro via telefone; Junto com a equipe, atualizei o mockup da loja Virtual para se encaixar as heurísticas de Nielsen; Iniciei o projeto do backend da loja virtual e configurei os frameworks.| A responsável do hemocentro não pôde me atender essa semana| Irei conversar com o Hemocentro na segunda que vem; Projeto Arquitetural; Implementar o que foi pedido para a entrega de DW na próxima sexta-feira.|
 |Landerson||||
 |Maria Luiza||||
 
