@@ -1,5 +1,6 @@
 Neste documento contém os links de integração do projeto
 ### Loja Virtual
+#### Acesso à loja: [Heroku](https://doacaodesangue-loja.herokuapp.com/)
 
 #### [Taiga](https://tree.taiga.io/project/helenfranca-doacao-de-sangue/taskboard/sprint-1-primeira-entrega)
 
