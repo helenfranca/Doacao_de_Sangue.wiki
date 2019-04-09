@@ -6,7 +6,7 @@
 ### Sistema de Venda
 ![Sistema de Venda.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Diagrama%20de%20Classe%20-%20Vendas.PNG)
 
-### Diagramasde Casos de Uso
+## Diagramasde Casos de Uso
 #### Realizar Compra
 ![Realizar Compra.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Caso%20de%20Uso/UC01%20-%20Realizar%20Compra.png)
 
