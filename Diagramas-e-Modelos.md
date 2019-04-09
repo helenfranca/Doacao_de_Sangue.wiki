@@ -24,3 +24,6 @@
 
 #### Gerar relatório
  ![Gerar relatório.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Caso%20de%20Uso/UC06%20-%20Gerar%20Relat%C3%B3rios%20Financeiros.png)
+
+## Diagrama da Lógica da arquitetura
+![Lógica da arquitetura.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Arquitetura%20L%C3%B3gica%20-%20Loja.PNG)
