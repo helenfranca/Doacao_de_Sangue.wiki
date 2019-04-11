@@ -58,11 +58,13 @@
 |Landerson||||
 |Maria Luiza||||
 
+##### **Observação**: Na transição da semana 7 para a semana 8, não tivemos muito sucesso com relação ao Hemocentro e decidimos por fundir novamente o projeto, para que pudessémos entregar as atividades. O escopo terá de ser alterado e dessa maneira estaremos nessa próxima semana atualizando toda a documentação conforme seria antes. 
+
 # Semana 8 (07/04 ~ 13/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Criar repositório para alocar os dados de código da loja virtual e para o app (serão dois sistemas)|||
-|Helen||||
+|Helen|Implementei o CRUD no back-end da aplicação, descrevi o diagrama de implementação e arquitetura do projeto|Tempo curto para o tanto de coisas que tinha para fazer|Implementar a demanda de CE, refatorar parte da documentação do projeto, e trabalhar na modelagem do banco|
 |Landerson||||
 |Maria Luiza||||
 
