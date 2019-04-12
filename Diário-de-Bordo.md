@@ -48,7 +48,7 @@
 |Guilherme|Refatorei o levantamento de recursos e o planejamento se riscos. Além de concluir a preparação do ambiente para o desenvolvimento do front end| Nenhum|Levantar as táticas para os atributos de qualidade|
 |Helen|Conversei com o Paulo e fiquei de ir ao Hemocentro para definir melhor o escopo geral; Acertei com a equipe alguns pontos sobre a gestão dos códigos|Horário para ir ao Hemocentro; Definição das tecnologias e ferramentas de desenvolvimento|Vou ao Hemocentro|
 |Landerson|Definição das tecnologias e ferramentas de desenvolvimento|Falta de conhecimento das ferramentas e tecnologias|Instalação das ferramentas e estudo das tecnologias|
-|Maria Luiza||||
+|Maria Luiza|Definimos tecnologias e ferramentas para desenvolvimento|Falta de conhecimento sobre as tecnologias|Atualizar mockup para atender a heuristica de Nielsen|
 
 # Semana 7 (31/03 ~ 06/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
@@ -56,17 +56,17 @@
 |Guilherme|Incrementei os atributos de qualidade; Criei as táticas para os atributos de qualidade; Estudo sobre como implementar o front-end|Nenhum|Criar repositório para alocar os dados de código da loja virtual e para o app (serão dois sistemas)|
 |Helen| Entrei em contato com o responsável no hemocentro via telefone; Junto com a equipe, atualizei o mockup da loja Virtual para se encaixar as heurísticas de Nielsen; Iniciei o projeto do backend da loja virtual e configurei os frameworks.| A responsável do hemocentro não pôde me atender essa semana| Irei conversar com o Hemocentro na segunda que vem; Projeto Arquitetural; Implementar o que foi pedido para a entrega de DW na próxima sexta-feira.|
 |Landerson||||
-|Maria Luiza||||
+|Maria Luiza|Refatorei o mockup da loja para atender as heurísticas de Nielsen|Disponibilidade de tempo apenas no final de semana|Implementar o front-end para próxima entrega|
 
-##### **Observação**: Na transição da semana 7 para a semana 8, não tivemos muito sucesso com relação ao Hemocentro e decidimos por fundir novamente o projeto, para que pudessémos entregar as atividades. O escopo terá de ser alterado e dessa maneira estaremos nessa próxima semana atualizando toda a documentação conforme seria antes. 
+##### **Observação**: Na transição da semana 7 para a semana 8, não tivemos muito sucesso com relação ao Hemocentro e decidimos por fundir novamente o projeto, para que pudéssemos entregar as atividades. O escopo terá de ser alterado e dessa maneira estaremos nessa próxima semana atualizando toda a documentação conforme seria antes. 
 
 # Semana 8 (07/04 ~ 13/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme|Criar repositório para alocar os dados de código da loja virtual e para o app (serão dois sistemas)|||
+|Guilherme|Criar repositório para alocar os dados de código|||
 |Helen|Implementei o CRUD no back-end da aplicação, descrevi o diagrama de implementação e arquitetura do projeto|Tempo curto para o tanto de coisas que tinha para fazer|Implementar a demanda de CE, refatorar parte da documentação do projeto, e trabalhar na modelagem do banco|
 |Landerson||||
-|Maria Luiza||||
+|Maria Luiza|Implementação do front-end|Tempo curto para finalizar, somado com o não conhecimento das tecnologias para o desenvolvimento|Melhorar a implementação do front-end, e aprender sobre a integração com o back-end em reunião com a equipe|
 
 # Semana 9 (14/04 ~ 20/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
