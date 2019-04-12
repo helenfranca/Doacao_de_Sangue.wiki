@@ -63,7 +63,7 @@
 # Semana 8 (07/04 ~ 13/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme|Criar repositório para alocar os dados de código|||
+|Guilherme|Criar repositório no github para alocar o front-end; estudo de HTML, CSS e Bootstrap; inicio do desenvolvimento: CRUDs criados no front end|Nenhum|Continuar a implementação do front-end|
 |Helen|Implementei o CRUD no back-end da aplicação, descrevi o diagrama de implementação e arquitetura do projeto|Tempo curto para o tanto de coisas que tinha para fazer|Implementar a demanda de CE, refatorar parte da documentação do projeto, e trabalhar na modelagem do banco|
 |Landerson||||
 |Maria Luiza|Implementação do front-end|Tempo curto para finalizar, somado com o não conhecimento das tecnologias para o desenvolvimento|Melhorar a implementação do front-end, e aprender sobre a integração com o back-end em reunião com a equipe|
