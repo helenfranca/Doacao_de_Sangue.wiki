@@ -55,7 +55,7 @@
 |---------|---------|---------|---------|
 |Guilherme|Incrementei os atributos de qualidade; Criei as táticas para os atributos de qualidade; Estudo sobre como implementar o front-end|Nenhum|Criar repositório para alocar os dados de código da loja virtual e para o app (serão dois sistemas)|
 |Helen| Entrei em contato com o responsável no hemocentro via telefone; Junto com a equipe, atualizei o mockup da loja Virtual para se encaixar as heurísticas de Nielsen; Iniciei o projeto do backend da loja virtual e configurei os frameworks.| A responsável do hemocentro não pôde me atender essa semana| Irei conversar com o Hemocentro na segunda que vem; Projeto Arquitetural; Implementar o que foi pedido para a entrega de DW na próxima sexta-feira.|
-|Landerson||||
+|Landerson|Início da implementação do back-end|Dificuldade com a nova linguagem|Continuar a implementação|
 |Maria Luiza|Refatorei o mockup da loja para atender as heurísticas de Nielsen|Disponibilidade de tempo apenas no final de semana|Implementar o front-end para próxima entrega|
 
 ##### **Observação**: Na transição da semana 7 para a semana 8, não tivemos muito sucesso com relação ao Hemocentro e decidimos por fundir novamente o projeto, para que pudéssemos entregar as atividades. O escopo terá de ser alterado e dessa maneira estaremos nessa próxima semana atualizando toda a documentação conforme seria antes. 
@@ -65,7 +65,7 @@
 |---------|---------|---------|---------|
 |Guilherme|Criar repositório no github para alocar o front-end; estudo de HTML, CSS e Bootstrap; inicio do desenvolvimento: CRUDs criados no front end|Nenhum|Continuar a implementação do front-end|
 |Helen|Implementei o CRUD no back-end da aplicação, descrevi o diagrama de implementação e arquitetura do projeto|Tempo curto para o tanto de coisas que tinha para fazer|Implementar a demanda de CE, refatorar parte da documentação do projeto, e trabalhar na modelagem do banco|
-|Landerson||||
+|Landerson|Implementação do CRUD de Hemocentro e Produtos|Dificuldade com a nova linguagem|Revisar escopo do projeto|
 |Maria Luiza|Implementação do front-end|Tempo curto para finalizar, somado com o não conhecimento das tecnologias para o desenvolvimento|Melhorar a implementação do front-end, e aprender sobre a integração com o back-end em reunião com a equipe|
 
 # Semana 9 (14/04 ~ 20/04)
@@ -73,7 +73,7 @@
 |---------|---------|---------|---------|
 |Guilherme||||
 |Helen||||
-|Landerson||||
+|Landerson|Revisando o escopo do projeto|Conexão com a internet||
 |Maria Luiza||||
 
 # Semana 10 (21/04 ~ 27/04)
