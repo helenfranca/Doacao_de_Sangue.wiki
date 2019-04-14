@@ -1,6 +1,3 @@
-## Definição de escopo
-Eis aqui uma descrição do escopo do projeto.
-
 ### Project Model Canvas do projeto
 ![Project Model Canvas do projeto.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/PMC.png)
 
@@ -28,7 +25,7 @@ Eis aqui uma descrição do escopo do projeto.
    * Atom - Release 1.35.1 / Visual Studio Code
    * JavaScript, HTML, CSS, Bootstrap, Angular
    * Balsamiq Mockup
-   * Post Man
+   * Postman
 
 ### Canvas de tecnologia
 ![Canvas de tecnologia.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Canvas%20de%20tecnologia.png)
@@ -36,17 +33,16 @@ Eis aqui uma descrição do escopo do projeto.
 ### Gerenciamento de riscos
 | Risco | Probabilidade | Impacto | Exposição | Ações de Mitigação| Ações de Contingência |
 |---|---|---|---|---|---|
-| Alagamento | 0,5 | 3 | 1,5 | - | Trabalhar remotamente |
-| Falta de energia elétrica  | 0,1  | 1 | 0,1 | Usar notebook na bateria | - |
-| Computador quebrar  | 0,3  | 5 | 1,5  | Fazer manutenção na máquina  | Enviar para o conserto |
-| Greve de ônibus  | 0,4  | 3 | 1,2  | - | Trabalhar remotamente |
-| Membro do grupo desistir | 0,3 | 5 | 1,5 | Estar comprometido com o projeto | Se adequar a nova realidade |
-| Membro do grupo adoecer | 0,3  | 4 | 1,2  | Cuidar da saúde | Se adequar a nova realidade |
-| Dificuldade no uso da tecnologia | 0,4 | 4 | 1,6  | Estudar a tecnologia | Estudar nova tecnologia |
-| Não adesão do hemocentro | 0,5 | 5 | 2,5 | Expor a necessidade da colaboração | Mudar a abordagem para coleta dos dados |
+| Alagamento | 0,5 | 6 | 3 | - | Trabalhar remotamente |
+| Falta de energia elétrica  | 0,1  | 6 | 0,7 | Usar notebook na bateria | - |
+| Computador quebrar  | 0,3  | 10 | 3  | Fazer manutenção na máquina  | Enviar para o conserto |
+| Greve de ônibus  | 0,4  | 6 | 2,4  | - | Trabalhar remotamente |
+| Membro do grupo desistir | 0,3 | 8 | 2,4 | Estar comprometido com o projeto | Se adequar a nova realidade |
+| Membro do grupo adoecer | 0,3  | 8 | 2,4  | Cuidar da saúde | Se adequar a nova realidade |
+| Dificuldade no uso da tecnologia | 0,4 | 8 | 3,2  | Estudar a tecnologia | Estudar nova tecnologia |
+| Não adesão do hemocentro | 0,5 | 10 | 5 | Expor a necessidade da colaboração | Mudar a abordagem para coleta dos dados |
 |  |   |   |   |   | |
-|  |   |   |   |   | |
-|  |   |   |   |   | |
+
 
 
 
