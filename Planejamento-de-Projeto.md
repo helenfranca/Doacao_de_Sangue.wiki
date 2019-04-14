@@ -26,9 +26,9 @@ Eis aqui uma descrição do escopo do projeto.
 
  - Software: <br>
    * Atom - Release 1.35.1 / Visual Studio Code
-   * JavaScript, HTML, CSS
-   * PWA - Web Progressive App
-   * Apresentações Google
+   * JavaScript, HTML, CSS, Bootstrap, Angular
+   * Balsamiq Mockup
+   * Post Man
 
 ### Canvas de tecnologia
 ![Canvas de tecnologia.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Canvas%20de%20tecnologia.png)
