@@ -74,7 +74,7 @@
 |Guilherme||||
 |Helen||||
 |Landerson|Revisando o escopo do projeto|Conexão com a internet||
-|Maria Luiza||||
+|Maria Luiza|Revisando todo escopo do projeto|Conexão com a internet||
 
 # Semana 10 (21/04 ~ 27/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
