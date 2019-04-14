@@ -72,7 +72,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen||||
+|Helen|Reunião com a equipe para revisão de todo o projeto depois de tantas idas e vindas sobre o que realmente iríamos implementar; |Pc com lentidão| ALterações que ficaram acordadas; Implementações para a entrega de CE|
 |Landerson|Revisando o escopo do projeto|Conexão com a internet||
 |Maria Luiza|Revisando todo escopo do projeto|Conexão com a internet||
 
