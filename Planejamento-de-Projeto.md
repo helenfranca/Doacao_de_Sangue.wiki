@@ -33,14 +33,14 @@
 ### Gerenciamento de riscos
 | Risco | Probabilidade | Impacto | Exposição | Ações de Mitigação| Ações de Contingência |
 |---|---|---|---|---|---|
-| Alagamento | 0,5 | 6 | 3 | - | Trabalhar remotamente |
-| Falta de energia elétrica  | 0,1  | 6 | 0,7 | Usar notebook na bateria | - |
-| Computador quebrar  | 0,3  | 10 | 3  | Fazer manutenção na máquina  | Enviar para o conserto |
+| Falta de energia elétrica  | 0,1  | 6 | 0,6 | Usar notebook na bateria | - |
 | Greve de ônibus  | 0,4  | 6 | 2,4  | - | Trabalhar remotamente |
 | Membro do grupo desistir | 0,3 | 8 | 2,4 | Estar comprometido com o projeto | Se adequar a nova realidade |
 | Membro do grupo adoecer | 0,3  | 8 | 2,4  | Cuidar da saúde | Se adequar a nova realidade |
-| Dificuldade no uso da tecnologia | 0,4 | 8 | 3,2  | Estudar a tecnologia | Estudar nova tecnologia |
+| Alagamento | 0,5 | 6 | 3 | - | Trabalhar remotamente |
+| Computador quebrar  | 0,3  | 10 | 3  | Fazer manutenção na máquina  | Enviar para o conserto |
 | Não adesão do hemocentro | 0,5 | 10 | 5 | Expor a necessidade da colaboração | Mudar a abordagem para coleta dos dados |
+| Dificuldade no uso da tecnologia | 0,7 | 8 | 5,6  | Estudar a tecnologia | Estudar nova tecnologia |
 |  |   |   |   |   | |
 
 
