@@ -7,7 +7,7 @@
 | O sistema deve notificar ao possível doador sobre uma nova doação|    M     |
 | O sistema deve permitir ao cliente realizar cadastro com dados básicos como nome completo, data de nascimento, email, sexo, cpf e telefone  |    M     |
 |O sistema deve permitir ao possível doador deve realizar cadastro com dados básicos como tipo e fator sanguíneo, se já realizou alguma doação e quando foi a última vez, já fez transfusão de sangue e há quanto tempo, se já teve alguma das doenças que impossibilita a doação (Malária, HIV, Hepatite B e/ou C), se já usou droga ilícita injetável |M|
-| O sistema deve permitir o administrador cadastrar o hemocentro com dados como CNAES, email, nome, telefone, endereço, horários e dias de funcionamento |    M     |
+| O sistema deve permitir o administrador cadastrar o hemocentro com dados como CNES, email, nome, telefone, endereço, horários e dias de funcionamento |    M     |
 | O sistema deve permitir o hemocentro confirmar a doação de um usuário |    M     |
 | O sistema deve permitir o possível doador pesquisar o hemocentro |    C    |
 | O sistema deve informar quando o possível doador está apto para doar |    S     |
