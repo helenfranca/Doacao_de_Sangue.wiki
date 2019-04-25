@@ -12,5 +12,8 @@
 ## Diagrama da Lógica da arquitetura
 ![Lógica da arquitetura.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Arquitetura%20L%C3%B3gica%20-%20Loja.PNG)
 
+## Diagrama de Implantação
+![Diagrama de Implantação.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Diagrama%20de%20Implanta%C3%A7%C3%A3o%20.png)
+
 ## Modelo Lógico dos dados
 ![Modelo Lógico.](https://github.com/helenfranca/Loja-Virtual---Back-end/blob/dev/Modelo%20do%20banco%20-%20Doa%C3%A7%C3%A3o%20de%20Sangue.PNG)
