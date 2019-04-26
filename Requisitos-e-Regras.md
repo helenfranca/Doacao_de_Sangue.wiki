@@ -9,34 +9,32 @@
 |O sistema deve permitir ao possível doador deve realizar cadastro com dados básicos como tipo e fator sanguíneo, se já realizou alguma doação e quando foi a última vez, já fez transfusão de sangue e há quanto tempo, se já teve alguma das doenças que impossibilita a doação (Malária, HIV, Hepatite B e/ou C), se já usou droga ilícita injetável |M|
 | O sistema deve permitir o administrador cadastrar o hemocentro com dados como CNES, email, nome, telefone, endereço, horários e dias de funcionamento |    M     |
 | O sistema deve permitir o hemocentro confirmar a doação de um usuário |    M     |
-| O sistema deve permitir o possível doador pesquisar o hemocentro |    C    |
-| O sistema deve informar quando o possível doador está apto para doar |    S     |
-| O sistema deve informar ao possível doador os impedimentos temporários para a doação |    S     |
-| O sistema deve informar ao possível doador os impedimentos definitivos para a doação |    S     |
-| O sistema deve calcular o prazo para próxima doação |    C     |
 | O sistema deve ser capaz de receber doações de usuários |    M     |
 | O sistema deve permitir ao hemocentro atualizar as informações do banco de sangue - informações da demanda| M |
 | O sistema deve permitir ao cliente realizar compras |    M     |
 | O sistema deve permitir ao administrador cadastrar produtos |    M     |
-| O sistema deve permitir ao cliente buscar produtos  |    S     |
 | O sistema deve permitir ao cliente realizar o pagamento da compra |    M     |
-
-Obs: Entrega
+| O sistema deve informar quando o possível doador está apto para doar |    S     |
+| O sistema deve informar ao possível doador os impedimentos temporários para a doação |    S     |
+| O sistema deve informar ao possível doador os impedimentos definitivos para a doação |    S     |
+| O sistema deve permitir ao cliente buscar produtos  |    S     |
+| O sistema deve permitir o possível doador pesquisar o hemocentro |    C    |
+| O sistema deve calcular o prazo para próxima doação |    C     |
 
 
 | Não Funcionais | Prioridades (MoSCoW)|Categoria|
 |---------|---------|---------|
 | O possível doador deverá ser notificado por meio de email.|   M    |Usabilidade|
-| O sistema deve funcionar em plataformas web responsivo (Google Chrome 52 ou superior)    |    S    |Portabilidade|
-| O sistema deve ser integrado com o serviço de mapas (Ex: Google Maps)      |    W    | Usabilidade |
 | Os dados devem ser confidenciais |    M     | Segurança |
 | O sistema deve se manter disponível para uso a todo momento para efetuar um serviço solicitado por algum usuário |    M     | Disponibilidade|
 | O sistema deve ser tolerante a falhas de processos  |    M     | Confiabilidade |
 | O sistema deve manter a integridade dos dados armazenados em seu banco de dados  |    M     | Segurança |
 | O sistema deve realizar autenticação do usuário  |    M     | Segurança |
+| O sistema deve ser integrado ao sistema de pagamento PayPal |    M    | Segurança|
+| O sistema deve funcionar em plataformas web responsivo (Google Chrome 52 ou superior)    |    S    |Portabilidade|
 | O sistema deve ser de simples navegação para até o mais leigo dos usuários  |    S     | Usabilidade |
 | O sistema deve atender as heuristícas de Nielsen |    S     | Usabilidade/Segurança/Confiabilidade |
-| O sistema deve ser integrado ao sistema de pagamento PayPal |    M    | Segurança|
+| O sistema deve ser integrado com o serviço de mapas (Ex: Google Maps)      |    W    | Usabilidade |
 
 
 | Regras de Negócio |
