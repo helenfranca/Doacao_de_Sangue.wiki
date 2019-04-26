@@ -72,11 +72,19 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|Reunião com a equipe para revisão de todo o projeto depois de tantas idas e vindas sobre o que realmente iríamos implementar; |Pc com lentidão| ALterações que ficaram acordadas; Implementações para a entrega de CE|
+|Helen|Reunião com o Landerson e a Maria Luiza via Hangout para revisão de todo o projeto depois de tantas idas e vindas sobre o que realmente iríamos implementar; Iniciei a modelagem do banco de dados |Pc com lentidão| Alterações que ficaram acordadas; Implementações para a entrega de CE|
 |Landerson|Revisando o escopo do projeto|Conexão com a internet||
 |Maria Luiza|Revisando todo escopo do projeto|Conexão com a internet||
 
 # Semana 10 (21/04 ~ 27/04)
+|Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
+|---------|---------|---------|---------|
+|Guilherme||||
+|Helen|[18 ~ 21] Implementei o banco de dados do projeto;[22 ~ 24] Fiz algumas alterações no back-end para a entrega de CE e ajudei a dupla do front-end com as dificuldades; [25] Fiz uma reunião com a equipe para tentar resolver alguns problemas de comunicação e outros pontos.|Falta de comunicação|Planejar os próximos passos do projeto|
+|Landerson||||
+|Maria Luiza||||
+
+# Semana 11 (28/04 ~ 04/05)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
