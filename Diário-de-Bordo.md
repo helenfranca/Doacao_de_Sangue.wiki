@@ -80,7 +80,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|[18 ~ 21] Implementei o banco de dados do projeto;[22 ~ 24] Fiz algumas alterações no back-end para a entrega de CE e ajudei a dupla do front-end com as dificuldades; [25] Fiz uma reunião com a equipe para tentar resolver alguns problemas de comunicação e outros pontos.[26]Planejei como poderíamos trabalhar no final de semana e no feriado e passei pra equipe|Falta de comunicação|Planejar os próximos passos do projeto|
+|Helen|[18 ~ 21] Implementei o banco de dados do projeto; [22 ~ 24] Fiz algumas alterações no back-end para a entrega de CE e ajudei a dupla do front-end com as dificuldades; [25] Fiz uma reunião com a equipe para tentar resolver alguns problemas de comunicação e outros pontos; [26]Planejei como poderíamos trabalhar no final de semana e no feriado e passei pra equipe; [27] Trabalhei nos testes e2e e unitários|Falta de comunicação|Planejar os próximos passos do projeto|
 |Landerson||||
 |Maria Luiza||||
 
@@ -88,7 +88,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|[29] Reunião com a equipe via Hangout para conversarmos sobre o que foi feito no final de semana e definirmos os próximos passos da semana.||Conforme foi acordado farei o diagrama de sequência, darei continuidade nos testes no back-end|
+|Helen|[28] Correção nos testes de produto; [29] Reunião com a equipe via Hangout para conversarmos sobre o que foi feito no final de semana e definirmos os próximos passos da semana.||Conforme foi acordado farei o diagrama de sequência, darei continuidade nos testes no back-end|
 |Landerson||||
 |Maria Luiza||||
 
