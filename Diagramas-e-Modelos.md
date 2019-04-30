@@ -9,7 +9,7 @@
 ![Sistema de Venda.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Diagrama%20de%20classes%20da%20an%C3%A1lise%20-%20Loja.PNG)
 
 ## Diagrama de Casos de Uso
-![Diagrama de caso de uso completo.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Caso%20de%20Uso/Diagrama%20de%20Caso%20de%20Uso%20-%20Sistema%20de%20Doa%C3%A7%C3%A3o%20e%20Loja%20Virtual.png)
+![Diagrama de caso de uso completo.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/diagramaDeClasses.png)
 
 ## Diagrama da Lógica da arquitetura
 ![Lógica da arquitetura.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Arquitetura%20L%C3%B3gica%20-%20Loja.PNG)
