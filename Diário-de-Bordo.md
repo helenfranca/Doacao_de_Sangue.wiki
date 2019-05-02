@@ -88,7 +88,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|[28] Correção nos testes de produto; [29] Reunião com a equipe via Hangout para conversarmos sobre o que foi feito no final de semana e definirmos os próximos passos da semana.||Conforme foi acordado farei o diagrama de sequência, darei continuidade nos testes no back-end|
+|Helen|[28] Correção nos testes de produto; [29] Reunião com a equipe via Hangout para conversarmos sobre o que foi feito no final de semana e definirmos os próximos passos da semana. Após a reunião por limitações em minha máquina pessoal combinei com o Landerson e passei para ele o diagrama de sequência e fiquei com os testes e o adiantamento de algumas questões da implementação; [30 ~ 01]Fiz uns ajustes no banco de dados e implementei alguns cruds essenciais para o andamento do projeto|Estou passando muito mal desde domingo(28)|Conforme foi acordado não mais farei o diagrama de sequência, porém darei continuidade nos testes no back-end e implementações de hemocentro, demanda, doações e outros.|
 |Landerson||||
 |Maria Luiza||||
 
