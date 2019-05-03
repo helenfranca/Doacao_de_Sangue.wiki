@@ -15,4 +15,4 @@
 ![Diagrama de Implantação.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Diagrama%20de%20Implanta%C3%A7%C3%A3o%20.png)
 
 ## Modelo Lógico dos dados
-![Modelo Lógico.](https://github.com/helenfranca/Loja-Virtual---Back-end/blob/dev/Modelo%20do%20banco%20-%20Doa%C3%A7%C3%A3o%20de%20Sangue.PNG)
+![Modelo Lógico.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/BD%20-%20doacao%20de%20sangue.png)
