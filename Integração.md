@@ -4,7 +4,7 @@ Neste documento contém os links de integração do projeto
 
 #### Git - Códigos:
 - [Back-end](https://github.com/LandsAlexandre/Loja-Virtual---Back-end)
-- [Front-end](https://github.com/GuilhermeBMaciel/Doacao_Sangue_Front-End)
+- [Front-end](https://github.com/malufreitas/doacao-sangue-front-end)
 
 #### [Taiga](https://tree.taiga.io/project/helenfranca-doacao-de-sangue/taskboard/sprint-1-primeira-entrega)
 #### [Travis CI](https://travis-ci.com/helenfranca/Loja-Virtual---Back-end)
