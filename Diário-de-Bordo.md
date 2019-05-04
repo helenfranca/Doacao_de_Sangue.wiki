@@ -71,7 +71,7 @@
 # Semana 9 (14/04 ~ 20/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme||||
+|Guilherme|Implentação do front-end|Pouco tempo disponível para desenvolvimento||
 |Helen|Reunião com o Landerson e a Maria Luiza via Hangout para revisão de todo o projeto depois de tantas idas e vindas sobre o que realmente iríamos implementar; Iniciei a modelagem do banco de dados |Pc com lentidão| Alterações que ficaram acordadas; Implementações para a entrega de CE|
 |Landerson|Revisando o escopo do projeto|Conexão com a internet||
 |Maria Luiza|Revisando todo escopo do projeto|Conexão com a internet||
@@ -79,7 +79,7 @@
 # Semana 10 (21/04 ~ 27/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme||||
+|Guilherme|Implentação do front-end|Pouco tempo disponível para desenvolvimento||
 |Helen|[18 ~ 21] Implementei o banco de dados do projeto; [22 ~ 24] Fiz algumas alterações no back-end para a entrega de CE e ajudei a dupla do front-end com as dificuldades; [25] Fiz uma reunião com a equipe para tentar resolver alguns problemas de comunicação e outros pontos; [26]Planejei como poderíamos trabalhar no final de semana e no feriado e passei pra equipe; [27] Trabalhei nos testes e2e e unitários|Falta de comunicação|Planejar os próximos passos do projeto|
 |Landerson||||
 |Maria Luiza||||
