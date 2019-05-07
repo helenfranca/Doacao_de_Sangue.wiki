@@ -20,6 +20,9 @@
 ## Modelo Lógico dos dados
 ![Modelo Lógico.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/BD%20-%20doacao%20de%20sangue.png)
 
+## Diagrama de Atividades - Doação
+![Processo de Doação.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Diagrama%20de%20atividade%20-%20Doa%C3%A7%C3%A3o.png)
+
 ## Diagrama de Sequência - Cadastrar Doador
 ![Cadastrar Doação](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Diagrama%20de%20sequencia%20-%20Cadastrar%20Doador.png)
 
