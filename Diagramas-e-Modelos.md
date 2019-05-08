@@ -15,7 +15,7 @@
 ![Diagrama de Implantação.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Diagrama%20de%20Implanta%C3%A7%C3%A3o%20.png)
 
 ## Diagrama de Estados
-![Diagrama de Estados.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/stateDiagram.png)
+![Diagrama de Estados.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Diagrama%20de%20estados%20-%20Compra.png)
 
 ## Modelo Lógico dos dados
 ![Modelo Lógico.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/BD%20-%20doacao%20de%20sangue.png)
