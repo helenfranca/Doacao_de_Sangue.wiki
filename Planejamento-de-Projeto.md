@@ -7,6 +7,9 @@
 #### Business Model Canvas do projeto
 ![Business Model Canvas do projeto.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Canvas/BMC.jpg)
 
+#### Canvas de tecnologia
+![Canvas de tecnologia.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Canvas/Canvas%20de%20tecnologia.png)
+
 #### Cronograma 
 <a href=https://bit.ly/2OBCKXY>Cronograma</a>
 <br>
@@ -27,10 +30,7 @@
    * Balsamiq Mockup
    * Postman
 
-### Canvas de tecnologia
-![Canvas de tecnologia.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Canvas/Canvas%20de%20tecnologia.png)
-
-### Gerenciamento de riscos
+#### Gerenciamento de riscos
 | Risco | Probabilidade | Impacto | Exposição | Ações de Mitigação| Ações de Contingência |
 |---|---|---|---|---|---|
 | Falta de energia elétrica  | 0,1  | 6 | 0,6 | Usar notebook na bateria | - |
