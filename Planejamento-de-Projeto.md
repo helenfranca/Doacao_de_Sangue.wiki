@@ -1,18 +1,18 @@
-### Project Model Canvas do projeto
-![Project Model Canvas do projeto.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/PMC.png)
+#### Project Model Canvas do projeto
+![Project Model Canvas do projeto.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Canvas/PMC.png)
 
-### Estrutura Analítica do Projeto
+#### Estrutura Analítica do Projeto
 ![](https://github.com/helenfranca/Doacao_de_Sangue/blob/df0991047e70517764a389fb9d1ee96794884eff/Imagens/WBS%20-%2001.jpg)
 
-### Business Model Canvas do projeto
-![Business Model Canvas do projeto.](https://raw.githubusercontent.com/helenfranca/Doacao_de_Sangue/master/Imagens/BMC.jpg)
+#### Business Model Canvas do projeto
+![Business Model Canvas do projeto.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Canvas/BMC.jpg)
 
-### Cronograma 
+#### Cronograma 
 <a href=https://bit.ly/2OBCKXY>Cronograma</a>
 <br>
 <a href=https://trello.com/b/rQVDnPPM/entrega-1>Trello</a>
 
-### Recursos necessários
+#### Recursos necessários
  - Humanos: <br>
    * Equipe de Desenvolvimento - Guilherme, Helen, Landerson e Maria Luiza 
    * Equipe de Consultores - Professores Felipe, Fabiano e Rodrigo Calhau
@@ -28,7 +28,7 @@
    * Postman
 
 ### Canvas de tecnologia
-![Canvas de tecnologia.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Imagens/Canvas%20de%20tecnologia.png)
+![Canvas de tecnologia.](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Canvas/Canvas%20de%20tecnologia.png)
 
 ### Gerenciamento de riscos
 | Risco | Probabilidade | Impacto | Exposição | Ações de Mitigação| Ações de Contingência |
