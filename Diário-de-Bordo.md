@@ -1,4 +1,4 @@
-# Semana 1 (18/02 ~ 23/02)
+## Semana 1 (18/02 ~ 23/02)
 
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
@@ -7,7 +7,7 @@
 |Landerson|Apoio na definição de tema do projeto|Nenhum|Elicitação de requisitos|
 |Maria Luiza|Decidimos o tema do projeto|Saúde||
 
-# Semana 2 (25/02 ~ 02/03)
+## Semana 2 (25/02 ~ 02/03)
 
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
@@ -16,7 +16,7 @@
 |Landerson|Elicitaçao dos requisitos. Escrita do PMC.|Nenhum|Criar canvas de aquecimento|
 |Maria Luiza|Montar o PMC Canvas. Levantamento de requisitos. Esboço das telas do protótipo|Nenhum|Criar canvas de aquecimento|
 
-# Semana 3 (03/03 ~ 09/03)
+## Semana 3 (03/03 ~ 09/03)
 
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
@@ -25,7 +25,7 @@
 |Landerson|Criar canvas do aquecimento|Nenhum|Elaborar WBS|
 |Maria Luiza|Criar canvas do aquecimento|Nenhum|Elaborar WBS|
 
-# Semana 4 (10/03 ~ 16/03)
+## Semana 4 (10/03 ~ 16/03)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Início do desenvolvimento do WBS, do cronograma, da estimativa de recursos e do plano de riscos.|Falta de tempo durante as aulas.|Desenvolver o WBS.|
@@ -33,7 +33,7 @@
 |Landerson|Criação da WBS do projeto, planejamento de riscos.|Nenhum|Dar continuidade a criação da WBS.|
 |Maria Luiza|Criação da WBS|Falta de tempo|Finalizar as atividades para as entregas na semana 5.|
 
-# Semana 5 (17/03 ~ 23/03)
+## Semana 5 (17/03 ~ 23/03)
 
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
@@ -42,7 +42,7 @@
 |Landerson|Organização da documentação do projeto|Nenhum|Estudar a metodologia de desenvolvimento de software PWA, Refatorar as atividades realizadas para o novo escopo do projeto|
 |Maria Luiza|Levantamento de recursos, Planejamento de riscos, Organização do trello com as atividades do projeto, Criação das telas da loja virtual, Cronograma|Nenhum|Refatorar as atividades realizadas para o novo escopo do projeto, Estudar as tecnologias levantadas durante a semana (html, java script, nodejs, TypeORM, nest)|
 
-# Semana 6 (24/03 ~ 30/03)
+## Semana 6 (24/03 ~ 30/03)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Refatorei o levantamento de recursos e o planejamento se riscos. Além de concluir a preparação do ambiente para o desenvolvimento do front end| Nenhum|Levantar as táticas para os atributos de qualidade|
@@ -50,7 +50,7 @@
 |Landerson|Definição das tecnologias e ferramentas de desenvolvimento|Falta de conhecimento das ferramentas e tecnologias|Instalação das ferramentas e estudo das tecnologias|
 |Maria Luiza|Definimos tecnologias e ferramentas para desenvolvimento|Falta de conhecimento sobre as tecnologias|Atualizar mockup para atender a heuristica de Nielsen|
 
-# Semana 7 (31/03 ~ 06/04)
+## Semana 7 (31/03 ~ 06/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Incrementei os atributos de qualidade; Criei as táticas para os atributos de qualidade; Estudo sobre como implementar o front-end|Nenhum|Criar repositório para alocar os dados de código da loja virtual e para o app (serão dois sistemas)|
@@ -60,7 +60,7 @@
 
 ##### **Observação**: Na transição da semana 7 para a semana 8, não tivemos muito sucesso com relação ao Hemocentro e decidimos por fundir novamente o projeto, para que pudéssemos entregar as atividades. O escopo terá de ser alterado e dessa maneira estaremos nessa próxima semana atualizando toda a documentação conforme seria antes. 
 
-# Semana 8 (07/04 ~ 13/04)
+## Semana 8 (07/04 ~ 13/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Criar repositório no github para alocar o front-end; estudo de HTML, CSS e Bootstrap; inicio do desenvolvimento: CRUDs criados no front end|Nenhum|Continuar a implementação do front-end|
@@ -68,7 +68,7 @@
 |Landerson|Implementação do CRUD de Hemocentro e Produtos|Dificuldade com a nova linguagem|Revisar escopo do projeto|
 |Maria Luiza|Implementação do front-end|Tempo curto para finalizar, somado com o não conhecimento das tecnologias para o desenvolvimento|Melhorar a implementação do front-end, e aprender sobre a integração com o back-end em reunião com a equipe|
 
-# Semana 9 (14/04 ~ 20/04)
+## Semana 9 (14/04 ~ 20/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Implentação do front-end|Pouco tempo disponível para desenvolvimento||
@@ -76,7 +76,7 @@
 |Landerson|Revisando o escopo do projeto|Conexão com a internet||
 |Maria Luiza|Revisando todo escopo do projeto|Conexão com a internet||
 
-# Semana 10 (21/04 ~ 27/04)
+## Semana 10 (21/04 ~ 27/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Implentação do front-end|Pouco tempo disponível para desenvolvimento||
@@ -84,7 +84,7 @@
 |Landerson||||
 |Maria Luiza||||
 
-# Semana 11 (28/04 ~ 04/05)
+## Semana 11 (28/04 ~ 04/05)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
@@ -92,10 +92,26 @@
 |Landerson||||
 |Maria Luiza||||
 
-# Semana 12 (05/05 ~ 11/05)
+## Semana 12 (05/05 ~ 11/05)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen||||
+|Helen|[07~09]Implementei doação, demanda e doador; [09]Revisei os diagramas, refiz alguns e montei a apresentação para entrega de LES.[10]Reorganizei com a equipe as tarefas para a próxima entrega;[11]Implementei criptografia, verifiquei o porque o heroku estava quebrando, consegui descobrir e consertar;|-|Implementar as táticas que restam, rotas do relatório e implementar a convocação.|
+|Landerson||||
+|Maria Luiza||||
+
+## Semana 13 (12/05 ~ 18/05)
+|Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
+|---------|---------|---------|---------|
+|Guilherme||||
+|Helen|||
+|Landerson||||
+|Maria Luiza||||
+
+## Semana 14 (19/05 ~ 25/05)
+|Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
+|---------|---------|---------|---------|
+|Guilherme||||
+|Helen|||
 |Landerson||||
 |Maria Luiza||||
