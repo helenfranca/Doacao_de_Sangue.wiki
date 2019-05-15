@@ -79,7 +79,7 @@
 ## Semana 10 (21/04 ~ 27/04)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme|Implentação do front-end|Pouco tempo disponível para desenvolvimento||
+|Guilherme|Implentação do front-end; Estudo sobre angular|Pouco tempo disponível para desenvolvimento||
 |Helen|[18 ~ 21] Implementei o banco de dados do projeto; [22 ~ 24] Fiz algumas alterações no back-end para a entrega de CE e ajudei a dupla do front-end com as dificuldades; [25] Fiz uma reunião com a equipe para tentar resolver alguns problemas de comunicação e outros pontos; [26]Planejei como poderíamos trabalhar no final de semana e no feriado e passei pra equipe; [27] Trabalhei nos testes e2e e unitários|Falta de comunicação|Planejar os próximos passos do projeto|
 |Landerson||||
 |Maria Luiza||||
@@ -87,7 +87,7 @@
 ## Semana 11 (28/04 ~ 04/05)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme||||
+|Guilherme|Implementação do front-end; Estudo sobre angular|||
 |Helen|[28] Correção nos testes de produto; [29] Reunião com a equipe via Hangout para conversarmos sobre o que foi feito no final de semana e definirmos os próximos passos da semana. Após a reunião por limitações em minha máquina pessoal combinei com o Landerson e passei para ele o diagrama de sequência e fiquei com os testes e o adiantamento de algumas questões da implementação; [30 ~ 01]Fiz uns ajustes no banco de dados e implementei alguns cruds essenciais para o andamento do projeto|Estou passando muito mal desde domingo(28)|Conforme foi acordado não mais farei o diagrama de sequência, porém darei continuidade nos testes no back-end e implementações de hemocentro, demanda, doações e outros.|
 |Landerson||||
 |Maria Luiza||||
@@ -95,7 +95,7 @@
 ## Semana 12 (05/05 ~ 11/05)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme||||
+|Guilherme|Implementação do front-end, relatórios, rotas e serviços|||
 |Helen|[07~09]Implementei doação, demanda e doador; [09]Revisei os diagramas, refiz alguns e montei a apresentação para entrega de LES.[10]Reorganizei com a equipe as tarefas para a próxima entrega;[11]Implementei criptografia, verifiquei o porque o heroku estava quebrando, consegui descobrir e consertar;|-|Implementar as táticas que restam, rotas do relatório e implementar a convocação.|
 |Landerson||||
 |Maria Luiza||||
