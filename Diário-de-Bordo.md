@@ -104,7 +104,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|||
+|Helen|[13~15] Implementei táticas de segurança no back-end; Implementei as rotas do relatório e inicie a lógica da convocação de doadores, além disso, fiz testes com o pacote cron do npm para testar jobs; [16] Mini-reunião com a equipe para verificar a integração para a próxima entrega de DW, amanhã e montei a apresentação.|Passei mal segunda[13] e terça[14], mesmo assim continuei produzindo, porém com menos eficiência que o normal.|Implementar no back-end as funcionalidades referentes a transação de compra, além de aprimorar a ideia da convocação.|
 |Landerson||||
 |Maria Luiza||||
 
