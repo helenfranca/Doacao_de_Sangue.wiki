@@ -28,3 +28,6 @@
 ![Doador](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Diagramas/Comportamental/Sequencia/Diagrama%20de%20sequencia%20-%20Doador.png)
 
 ![Doação](https://github.com/helenfranca/Doacao_de_Sangue/blob/master/Diagramas/Comportamental/Sequencia/Diagrama%20de%20sequencia%20-%20Registro%20de%20doa%C3%A7%C3%A3o.png)
+
+#### Diagrama do banco de dados
+![Diagrama relacional](https://raw.githubusercontent.com/helenfranca/Doacao_de_Sangue/master/Diagramas/Banco/BD%20-%20doacao%20de%20sangue.png)
