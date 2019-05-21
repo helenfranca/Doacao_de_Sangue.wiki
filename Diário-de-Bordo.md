@@ -104,7 +104,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|[13~15] Implementei táticas de segurança no back-end; Implementei as rotas do relatório e inicie a lógica da convocação de doadores, além disso, fiz testes com o pacote cron do npm para testar jobs; [16] Mini-reunião com a equipe para verificar a integração para a próxima entrega de DW, amanhã e montei a apresentação.|Passei mal segunda[13] e terça[14], mesmo assim continuei produzindo, porém com menos eficiência que o normal.|Implementar no back-end as funcionalidades referentes a transação de compra, além de aprimorar a ideia da convocação.|
+|Helen|[13~15] Implementei táticas de segurança no back-end; Implementei as rotas do relatório e inicie a lógica da convocação de doadores, além disso, fiz testes com o pacote cron do npm para testar jobs; [16] Mini-reunião com a equipe para verificar a integração para a próxima entrega de DW que será amanhã e montei a apresentação.|Passei mal segunda[13] e terça[14], mesmo assim continuei produzindo, porém com menos eficiência que o normal.|Implementar no back-end as funcionalidades referentes a transação de compra, além de aprimorar a ideia da convocação.|
 |Landerson||||
 |Maria Luiza|[13] Continuei estudando as tecnologia, tentei fazer a busca de produtos, mas sem sucesso; [14 ~ 15] Continuei desenvolvendo o front-end, e conclui quase tudo que havia planejado (temos: cadastro, login, catalogo, filtro, validador de cep, faltou busca), organizei o projeto em model e viewer; [16] Mostrei a equipe o que consegui implementar do front-end e Guilherme mostrou o relatório que fez. A noite juntei as duas partes da implementação e organizei a parte de relatórios, para permanecer um "menu" ao mudar a visualização de um relatório para outro; [17] Pensei em novos relatórios para inserir (qtd de clientes comuns e doadores, qtd de produtos e seus tipos). |Dedicar todo meu tempo disponível para o trabalho, e deixar de lado as outras disciplinas e tarefas, com isso acabei perdendo alguns prazos de entrega de atividades de DW e fiquei para trás nas atividades GSI|Melhorar o menu que está no relatório, inserir gráfico no relatório além das tabelas, dar andamento à parte de carrinho de compras e pagamento dos produtos da nossa loja virtual, iniciar a parte de doação de sangue do front-end porque por enquanto temos apenas da loja virtual, conversar com o grupo sobre os diagramas que precisamos desenvolver para a entrega de LES e distribuir as tarefas.|
 
@@ -112,6 +112,14 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|||
+|Helen|[21]Fiz uma reunião em sala com o Landerson e a Maria Luiza para definirmos as próximas atividades do projeto; A entrega de DW foi adiada para próxima quarta-feira, daí aproveitamos para realizar a integração do front e back em relação a autenticação.|Tivemos um erro de Cors no navegador|Projeto de Dados (solução de persistência e diagrama relacional); Continuar a implementação da convocação|
+|Landerson||||
+|Maria Luiza||||
+
+## Semana 15 (26/05 ~ 01/06)
+|Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
+|---------|---------|---------|---------|
+|Guilherme||||
+|Helen||||
 |Landerson||||
 |Maria Luiza||||
