@@ -112,7 +112,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|[21]Fiz uma reunião em sala com o Landerson e a Maria Luiza para definirmos as próximas atividades do projeto; A entrega de DW foi adiada para próxima quarta-feira, daí aproveitamos para realizar a integração do front e back em relação a autenticação.|Tivemos um erro de Cors no navegador|Projeto de Dados (solução de persistência e diagrama relacional); Continuar a implementação da convocação|
+|Helen|[21]Fiz uma reunião em sala com o Landerson e a Maria Luiza para definirmos as próximas atividades do projeto; A entrega de DW foi adiada para próxima quarta-feira, daí aproveitamos para realizar a integração do front e back em relação a autenticação; [23] Projeto de dados - Persistência de dados e diagrama relacional;|Tivemos um erro de Cors no navegador|Projeto de Dados (solução de persistência e diagrama relacional); Continuar a implementação da convocação|
 |Landerson||||
 |Maria Luiza||||
 
