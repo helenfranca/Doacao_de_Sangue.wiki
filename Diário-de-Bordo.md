@@ -81,7 +81,7 @@
 |---------|---------|---------|---------|
 |Guilherme|Implentação do front-end; Estudo sobre angular|Pouco tempo disponível para desenvolvimento||
 |Helen|[18 ~ 21] Implementei o banco de dados do projeto; [22 ~ 24] Fiz algumas alterações no back-end para a entrega de CE e ajudei a dupla do front-end com as dificuldades; [25] Fiz uma reunião com a equipe para tentar resolver alguns problemas de comunicação e outros pontos; [26]Planejei como poderíamos trabalhar no final de semana e no feriado e passei pra equipe; [27] Trabalhei nos testes e2e e unitários|Falta de comunicação|Planejar os próximos passos do projeto|
-|Landerson||||
+|Landerson|Não pude ajudar a equipe nesta semana|Falta de computador para realizar as atividades do trabalho||
 |Maria Luiza|[22 ~ 24]Implementação o front-end para a entrega de Comércio Eletrônico; [25] Reunião com a equipe para conversar sobre comunicação entre os componentes, a respeito da dificuldade com o front-end, e me comprometi a estudar o curso de angular que outros colegas nos indicaram; [26] Comecei a estudar sobre o angular (vi 3 vídeo-aulas de introdução). |Muita dificuldade com a tecnologia|Estudar as tecnologias (angular, html, javascript)|
 
 ## Semana 11 (28/04 ~ 04/05)
@@ -89,7 +89,7 @@
 |---------|---------|---------|---------|
 |Guilherme|Implementação do front-end; Estudo sobre angular|||
 |Helen|[28] Correção nos testes de produto; [29] Reunião com a equipe via Hangout para conversarmos sobre o que foi feito no final de semana e definirmos os próximos passos da semana. Após a reunião por limitações em minha máquina pessoal combinei com o Landerson e passei para ele o diagrama de sequência e fiquei com os testes e o adiantamento de algumas questões da implementação; [30 ~ 01]Fiz uns ajustes no banco de dados e implementei alguns cruds essenciais para o andamento do projeto|Estou passando muito mal desde domingo(28)|Conforme foi acordado não mais farei o diagrama de sequência, porém darei continuidade nos testes no back-end e implementações de hemocentro, demanda, doações e outros.|
-|Landerson||||
+|Landerson|Modelagem comportamental do sistema (diagrama de sequencia, diagrama de atividades e estados)|Falta de um computador para realizar as atividades do trabalho em casa||
 |Maria Luiza|[29 ~ 4] Estudando as tecnologias (vi 22 vídeo-aulas do angular sobre formulário, serviço, validação de campos, eventos onclick, mensagem de erro), e começando a refazer o projeto do front-end no novo formato escolhido (cadastro e login)|Dedicar todo meu tempo disponível para o trabalho, e deixar de lado as outras disciplinas e tarefas. Enxaqueca durante alguns dias.|Continuar estudando as tecnologias e terminar de refazer o front-end no novo modelo|
 
 ## Semana 12 (05/05 ~ 11/05)
@@ -97,7 +97,7 @@
 |---------|---------|---------|---------|
 |Guilherme|Implementação do front-end, relatórios, rotas e serviços|||
 |Helen|[07~09]Implementei doação, demanda e doador; [09]Revisei os diagramas, refiz alguns e montei a apresentação para entrega de LES.[10]Reorganizei com a equipe as tarefas para a próxima entrega;[11]Implementei criptografia, verifiquei o porque o heroku estava quebrando, consegui descobrir e consertar;|-|Implementar as táticas que restam, rotas do relatório e implementar a convocação.|
-|Landerson||||
+|Landerson|Passei um tempo preparando o ambiente de programação no meu computador novo. Aproveitei, também, para estudar sobre como implementar táticas de segurança no sistema|Nenhuma|Implementar algumas táticas de segurança que estudei|
 |Maria Luiza|[5] Assisti vídeo-aulas sobre rotas no angular; [6] Me ausentei da aula, pois estava me sentindo mal. Mas, assisti vídeo-aulas em casa sobre validação de campo e formulário de CEP, onde preenche automaticamente as informações de endereço, e implementei no nosso trabalho; [7] Fui à aula mesmo me sentindo mal, não rendi nada. No final do dia tentei assistir uma vídeo-aula sobre form-group no angular, mas foi tudo que consegui pois estava passando muito mal; [8] Fui ao médico e fui diagnosticada com gripe, só consegui ficar de cama e fiquei de atestado nesse dia; [9] Ainda de atestado, porém ao final do dia me senti melhor e assisti vídeo-aulas. Aprendi como simular servidor REST (json-server) e apliquei em nosso projeto; [10] Continuei estudando as tecnologias com apoio do curso angular, e aprendi a listar elementos em uma tabela, listei os produtos do nosso projeto.|Peguei uma gripe que me derrubou e atrapalhou meu planejamento|Finalizar o desenvolvimento do site contendo: cadastro, login, catalogo, filtro, busca. Solicitei ao Guilherme que fizesse a parte de relatórios.|
 
 ## Semana 13 (12/05 ~ 18/05)
@@ -105,7 +105,7 @@
 |---------|---------|---------|---------|
 |Guilherme||||
 |Helen|[13~15] Implementei táticas de segurança no back-end; Implementei as rotas do relatório e inicie a lógica da convocação de doadores, além disso, fiz testes com o pacote cron do npm para testar jobs; [16] Mini-reunião com a equipe para verificar a integração para a próxima entrega de DW que será amanhã e montei a apresentação.|Passei mal segunda[13] e terça[14], mesmo assim continuei produzindo, porém com menos eficiência que o normal.|Implementar no back-end as funcionalidades referentes a transação de compra, além de aprimorar a ideia da convocação.|
-|Landerson||||
+|Landerson|Implementação de táticas de segurança relacionados a autenticação e autorização de usuários no back-end e no front-end|Poucos conhecimentos em nodejs, e angular, e seus frameworks|Continuar a implementação de testes|
 |Maria Luiza|[13] Continuei estudando as tecnologia, tentei fazer a busca de produtos, mas sem sucesso; [14 ~ 15] Continuei desenvolvendo o front-end, e conclui quase tudo que havia planejado (temos: cadastro, login, catalogo, filtro, validador de cep, faltou busca), organizei o projeto em model e viewer; [16] Mostrei a equipe o que consegui implementar do front-end e Guilherme mostrou o relatório que fez. A noite juntei as duas partes da implementação e organizei a parte de relatórios, para permanecer um "menu" ao mudar a visualização de um relatório para outro; [17] Pensei em novos relatórios para inserir (qtd de clientes comuns e doadores, qtd de produtos e seus tipos). |Dedicar todo meu tempo disponível para o trabalho, e deixar de lado as outras disciplinas e tarefas, com isso acabei perdendo alguns prazos de entrega de atividades de DW e fiquei para trás nas atividades GSI|Melhorar o menu que está no relatório, inserir gráfico no relatório além das tabelas, dar andamento à parte de carrinho de compras e pagamento dos produtos da nossa loja virtual, iniciar a parte de doação de sangue do front-end porque por enquanto temos apenas da loja virtual, conversar com o grupo sobre os diagramas que precisamos desenvolver para a entrega de LES e distribuir as tarefas.|
 
 ## Semana 14 (19/05 ~ 25/05)
@@ -113,7 +113,7 @@
 |---------|---------|---------|---------|
 |Guilherme||||
 |Helen|[21]Fiz uma reunião em sala com o Landerson e a Maria Luiza para definirmos as próximas atividades do projeto; A entrega de DW foi adiada para próxima quarta-feira, daí aproveitamos para realizar a integração do front e back em relação a autenticação; [23] Projeto de dados - Persistência de dados e diagrama relacional;|Tivemos um erro de Cors no navegador|Projeto de Dados (solução de persistência e diagrama relacional); Continuar a implementação da convocação|
-|Landerson||||
+|Landerson|Não consegui continuar a implementação dos testes por conta de problemas que estava tendo na comunicação entre front-end e back-end. Despois de descobrir o problema gastei um bom tempo estudando como resolvê-lo. Ajustes no back-end para habilitar Cross-origin resource sharing (cors).|Dificuldades com a tecnologia|Revisão dos diagramas de análise do sistema e modelagem da arquitetura lógica e física|
 |Maria Luiza||||
 
 ## Semana 15 (26/05 ~ 01/06)
