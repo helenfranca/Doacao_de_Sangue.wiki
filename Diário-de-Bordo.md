@@ -119,7 +119,7 @@
 ## Semana 15 (26/05 ~ 01/06)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme||||
+|Guilherme|Configurar um segundo ambiente C9 para implementação do front-end; buscar métodos das classes no git do back-end para implementar no diagrama de classes de projeto|||
 |Helen||||
 |Landerson||||
 |Maria Luiza||||
