@@ -120,6 +120,14 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Configurar um segundo ambiente C9 para implementação do front-end; buscar métodos das classes no git do back-end para implementar no diagrama de classes de projeto|||
+|Helen|[27]Junto com a Maria Luiza fiz o canvas de Proposta de valor; Montei a apresentação para as apresentações de LES e DW; Revisei os diagramas para a apresentação; Comecei a trabalhar na melhoria da organização da arquitetura do projeto back-end em relação a persistência;|Comunicação|Iniciar a implementação da parte lógica da compra|
+|Landerson||||
+|Maria Luiza||||
+
+## Semana 16 (02/06 ~ 08/06)
+|Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
+|---------|---------|---------|---------|
+|Guilherme||||
 |Helen||||
 |Landerson||||
 |Maria Luiza||||
