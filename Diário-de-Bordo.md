@@ -111,10 +111,10 @@
 ## Semana 14 (19/05 ~ 25/05)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme|Estudo sobre front-end: angular com bootstrap e outros frameworks; Refatorei o diagrama de classes da análise seguindo orietações do professor Fabiano.|||
+|Guilherme|Estudo sobre front-end: angular com bootstrap e outros frameworks; Refatorei o diagrama de classes da análise seguindo orientações do professor Fabiano.|||
 |Helen|[21]Fiz uma reunião em sala com o Landerson e a Maria Luiza para definirmos as próximas atividades do projeto; A entrega de DW foi adiada para próxima quarta-feira, daí aproveitamos para realizar a integração do front e back em relação a autenticação; [23] Projeto de dados - Persistência de dados e diagrama relacional;|Tivemos um erro de Cors no navegador|Projeto de Dados (solução de persistência e diagrama relacional); Continuar a implementação da convocação|
-|Landerson|Não consegui continuar a implementação dos testes por conta de problemas que estava tendo na comunicação entre front-end e back-end. Despois de descobrir o problema gastei um bom tempo estudando como resolvê-lo. Ajustes no back-end para habilitar Cross-origin resource sharing (cors).|Dificuldades com a tecnologia|Revisão dos diagramas de análise do sistema e modelagem da arquitetura lógica e física|
-|Maria Luiza||||
+|Landerson|Não consegui continuar a implementação dos testes por conta de problemas que estava tendo na comunicação entre front-end e back-end. Depois de descobrir o problema gastei um bom tempo estudando como resolvê-lo. Ajustes no back-end para habilitar Cross-origin resource sharing (cors).|Dificuldades com a tecnologia|Revisão dos diagramas de análise do sistema e modelagem da arquitetura lógica e física|
+|Maria Luiza|[21] Reunião com Helen e Landerson durante a aula para planejar os próximos passos do projeto; [23~24] Fiz o diagrama de interface; [25] Reunião muito produtiva com Helen e Landerson no leds durante a manhã de sábado, conversamos sobre a comunicação do back e front, Helen me auxiliou com o github via linha de comando, e conversamos sobre o que precisamos finalizar para terminar o mês com o projeto completo.|Trânsito, tempo e comunicação|Estudar sobre as formas de fazer o fluxo de compra da loja virtual, carrinho de compras, pagamento|
 
 ## Semana 15 (26/05 ~ 01/06)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
@@ -122,7 +122,7 @@
 |Guilherme|Configurar um segundo ambiente C9 para implementação do front-end; buscar métodos das classes no git do back-end para implementar no diagrama de classes de projeto|||
 |Helen|[27]Fiz o canvas de Proposta de valor junto com a Maria Luiza em aula; Já fora de classe montei a apresentação para as apresentações de LES e DW; Revisei os diagramas para a apresentação; Comecei a trabalhar na melhoria da organização da arquitetura do projeto back-end em relação a persistência;|Comunicação|Iniciar a implementação da parte lógica da compra|
 |Landerson||||
-|Maria Luiza||||
+|Maria Luiza|[27] Helen e eu fizemos o canvas de proposta de valor durante a aula;|Comunicação||
 
 ## Semana 16 (02/06 ~ 08/06)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
