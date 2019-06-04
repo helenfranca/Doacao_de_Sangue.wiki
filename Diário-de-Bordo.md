@@ -128,6 +128,14 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
+|Helen|[02~03]Remodelei a arquitetura do projeto, separando a lógica de montagem dos objetos e geral, da conversa com o banco; Implementei a convocação por email;||Trabalhar na loja virtual|
+|Landerson||||
+|Maria Luiza||||
+
+## Semana 17 (09/06 ~ 15/06)
+|Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
+|---------|---------|---------|---------|
+|Guilherme||||
 |Helen||||
 |Landerson||||
 |Maria Luiza||||
