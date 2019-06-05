@@ -128,7 +128,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|[02~03]Remodelei a arquitetura do projeto, separando a lógica de montagem dos objetos e geral, da conversa com o banco; Implementei a convocação por email;Resolvi os 'problemas' que o sonar estava apontando; ||Trabalhar na loja virtual|
+|Helen|[02~03]Remodelei a arquitetura do projeto, separando a lógica de montagem dos objetos e geral, da conversa com o banco; Implementei a convocação por email; Resolvi os 'problemas' que o sonar estava apontando;[04] Integrei o desenvolvimento do projeto na branch de produção com a versão funcional e mais atual;|Tempo|Trabalhar na loja virtual|
 |Landerson||||
 |Maria Luiza||||
 
