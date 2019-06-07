@@ -121,7 +121,7 @@
 |---------|---------|---------|---------|
 |Guilherme|Configurar um segundo ambiente C9 para implementação do front-end; buscar métodos das classes no git do back-end para implementar no diagrama de classes de projeto; estudo sobre "guards" e sessões no front-end|||
 |Helen|[27]Fiz o canvas de Proposta de valor junto com a Maria Luiza em aula; Já fora de classe montei a apresentação para as apresentações de LES e DW; Revisei os diagramas para a apresentação; Comecei a trabalhar na melhoria da organização da arquitetura do projeto back-end em relação a persistência;|Comunicação|Iniciar a implementação da parte lógica da compra|
-|Landerson||||
+|Landerson|Implementação de testes unitários|Dificuldade com o framework de testes JEST|Implementação dos testes de integração|
 |Maria Luiza|[27] Helen e eu fizemos o canvas de proposta de valor durante a aula;|Comunicação||
 
 ## Semana 16 (02/06 ~ 08/06)
@@ -129,7 +129,7 @@
 |---------|---------|---------|---------|
 |Guilherme|Criei um terceiro ambiente C9, dessa vez com base NodeJS a fim de solucionar o problema que impedia de testar o front-end; criei e adaptei as telas de: login, criar demanda, confirmar doação, help e cadastrar doador; criação do modal confirmar-shared|||
 |Helen|[02~03]Remodelei a arquitetura do projeto, separando a lógica de montagem dos objetos e geral, da conversa com o banco; Implementei a convocação por e-mail; Resolvi os 'problemas' que o sonar estava apontando;[04] Integrei o desenvolvimento do projeto na branch de produção com a versão funcional e mais atual;[06]Resolvi uns conflitos do C9 e auxiliei o Guilherme também com o C9, porém no Front-end;[07]Iniciei a implementação do parte de endereços que atenderá a hemocentros e compras|Tempo|Trabalhar na loja virtual|
-|Landerson||||
+|Landerson|Continuar a implementação de testes unitários e iniciar os testes de integração no back end|Dificuldade com framework de testes JEST||
 |Maria Luiza||||
 
 ## Semana 17 (09/06 ~ 15/06)
