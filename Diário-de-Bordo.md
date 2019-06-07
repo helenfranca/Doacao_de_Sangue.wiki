@@ -128,7 +128,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme|Criei um terceiro ambiente C9, dessa vez com base NodeJS a fim de solucionar o problema que impedia de testar o front-end; criei e adaptei as telas de: login, criar demanda, confirmar doação, help e cadastrar doador; criação do modal confirmar-shared|||
-|Helen|[02~03]Remodelei a arquitetura do projeto, separando a lógica de montagem dos objetos e geral, da conversa com o banco; Implementei a convocação por email; Resolvi os 'problemas' que o sonar estava apontando;[04] Integrei o desenvolvimento do projeto na branch de produção com a versão funcional e mais atual;|Tempo|Trabalhar na loja virtual|
+|Helen|[02~03]Remodelei a arquitetura do projeto, separando a lógica de montagem dos objetos e geral, da conversa com o banco; Implementei a convocação por e-mail; Resolvi os 'problemas' que o sonar estava apontando;[04] Integrei o desenvolvimento do projeto na branch de produção com a versão funcional e mais atual;[06]Resolvi uns conflitos do C9 e auxiliei o Guilherme também com o C9, porém no Front-end;[07]Iniciei a implementação do parte de endereços que atenderá a hemocentros e compras|Tempo|Trabalhar na loja virtual|
 |Landerson||||
 |Maria Luiza||||
 
