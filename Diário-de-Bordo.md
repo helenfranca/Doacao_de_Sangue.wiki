@@ -136,6 +136,6 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen||||
+|Helen|[10]Tentei ajudar o Guilherme no front, porém precisei pedir ajuda ao carlos Gruilherme, membro de outro grupo;[11]Implementei rota de busca pelo cpf do doador|Estou sem notebook temporariamente, sendo assim tenho que usar o tempo no LEDS para o projeto; E também alguns conflitos na comunicação.||
 |Landerson||||
 |Maria Luiza||||
