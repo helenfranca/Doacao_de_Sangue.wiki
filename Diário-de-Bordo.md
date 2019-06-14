@@ -90,7 +90,7 @@
 |Guilherme|Implementação do front-end; Estudo sobre angular|||
 |Helen|[28] Correção nos testes de produto; [29] Reunião com a equipe via Hangout para conversarmos sobre o que foi feito no final de semana e definirmos os próximos passos da semana. Após a reunião por limitações em minha máquina pessoal combinei com o Landerson e passei para ele o diagrama de sequência e fiquei com os testes e o adiantamento de algumas questões da implementação; [30 ~ 01]Fiz uns ajustes no banco de dados e implementei alguns cruds essenciais para o andamento do projeto|Estou passando muito mal desde domingo(28)|Conforme foi acordado não mais farei o diagrama de sequência, porém darei continuidade nos testes no back-end e implementações de hemocentro, demanda, doações e outros.|
 |Landerson|Modelagem comportamental do sistema (diagrama de sequencia, diagrama de atividades e estados)|Falta de um computador para realizar as atividades do trabalho em casa||
-|Maria Luiza|[29 ~ 4] Estudando as tecnologias (vi 22 vídeo-aulas do angular sobre formulário, serviço, validação de campos, eventos onclick, mensagem de erro), e começando a refazer o projeto do front-end no novo formato escolhido (cadastro e login)|Dedicar todo meu tempo disponível para o trabalho, e deixar de lado as outras disciplinas e tarefas. Enxaqueca durante alguns dias.|Continuar estudando as tecnologias e terminar de refazer o front-end no novo modelo|
+|Maria Luiza|[29 ~ 4] Estudando as tecnologias (vi 22 vídeo-aulas do angular sobre formulário, serviço, validação de campos, eventos onclick, mensagem de erro), e começando a refazer o projeto do front-end no novo formato escolhido (cadastro e login)|Enxaqueca durante alguns dias.|Continuar estudando as tecnologias e terminar de refazer o front-end no novo modelo|
 
 ## Semana 12 (05/05 ~ 11/05)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
@@ -106,7 +106,7 @@
 |Guilherme|Estudo sobre front-end: angular com bootstrap; Tentativa de fazer um relatório com gráficos de linhas, "pizza", "donuts", etc; Configuração do C9 para utilizá-lo como um ambiente de desenvolvimento em salas de aula|||
 |Helen|[13~15] Implementei táticas de segurança no back-end; Implementei as rotas do relatório e inicie a lógica da convocação de doadores, além disso, fiz testes com o pacote cron do npm para testar jobs; [16] Mini-reunião com a equipe para verificar a integração para a próxima entrega de DW que será amanhã e montei a apresentação.|Passei mal segunda[13] e terça[14], mesmo assim continuei produzindo, porém com menos eficiência que o normal.|Implementar no back-end as funcionalidades referentes a transação de compra, além de aprimorar a ideia da convocação.|
 |Landerson|Implementação de táticas de segurança relacionados a autenticação e autorização de usuários no back-end e no front-end|Poucos conhecimentos em nodejs, e angular, e seus frameworks|Continuar a implementação de testes|
-|Maria Luiza|[13] Continuei estudando as tecnologia, tentei fazer a busca de produtos, mas sem sucesso; [14 ~ 15] Continuei desenvolvendo o front-end, e conclui quase tudo que havia planejado (temos: cadastro, login, catalogo, filtro, validador de cep, faltou busca), organizei o projeto em model e viewer; [16] Mostrei a equipe o que consegui implementar do front-end e Guilherme mostrou o relatório que fez. A noite juntei as duas partes da implementação e organizei a parte de relatórios, para permanecer um "menu" ao mudar a visualização de um relatório para outro; [17] Pensei em novos relatórios para inserir (qtd de clientes comuns e doadores, qtd de produtos e seus tipos). |Dedicar todo meu tempo disponível para o trabalho, e deixar de lado as outras disciplinas e tarefas, com isso acabei perdendo alguns prazos de entrega de atividades de DW e fiquei para trás nas atividades GSI|Melhorar o menu que está no relatório, inserir gráfico no relatório além das tabelas, dar andamento à parte de carrinho de compras e pagamento dos produtos da nossa loja virtual, iniciar a parte de doação de sangue do front-end porque por enquanto temos apenas da loja virtual, conversar com o grupo sobre os diagramas que precisamos desenvolver para a entrega de LES e distribuir as tarefas.|
+|Maria Luiza|[13] Continuei estudando as tecnologia, tentei fazer a busca de produtos, mas sem sucesso; [14 ~ 15] Continuei desenvolvendo o front-end, e conclui quase tudo que havia planejado (temos: cadastro, login, catalogo, filtro, validador de cep, faltou busca), organizei o projeto em model e viewer; [16] Mostrei a equipe o que consegui implementar do front-end e Guilherme mostrou o relatório que fez. A noite juntei as duas partes da implementação e organizei a parte de relatórios, para permanecer um "menu" ao mudar a visualização de um relatório para outro; [17] Pensei em novos relatórios para inserir (qtd de clientes comuns e doadores, qtd de produtos e seus tipos). |Tempo|Melhorar o menu que está no relatório, inserir gráfico no relatório além das tabelas, dar andamento à parte de carrinho de compras e pagamento dos produtos da nossa loja virtual, iniciar a parte de doação de sangue do front-end porque por enquanto temos apenas da loja virtual, conversar com o grupo sobre os diagramas que precisamos desenvolver para a entrega de LES e distribuir as tarefas.|
 
 ## Semana 14 (19/05 ~ 25/05)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
@@ -122,7 +122,7 @@
 |Guilherme|Configurar um segundo ambiente C9 para implementação do front-end; buscar métodos das classes no git do back-end para implementar no diagrama de classes de projeto; estudo sobre "guards" e sessões no front-end|||
 |Helen|[27]Fiz o canvas de Proposta de valor junto com a Maria Luiza em aula; Já fora de classe montei a apresentação para as apresentações de LES e DW; Revisei os diagramas para a apresentação; Comecei a trabalhar na melhoria da organização da arquitetura do projeto back-end em relação a persistência;|Comunicação|Iniciar a implementação da parte lógica da compra|
 |Landerson|Implementação de testes unitários|Dificuldade com o framework de testes JEST|Implementação dos testes de integração|
-|Maria Luiza|[27] Helen e eu fizemos o canvas de proposta de valor durante a aula;|Comunicação||
+|Maria Luiza|[27] Helen e eu fizemos o canvas de proposta de valor durante a aula; [29] Entrega de DW;|Comunicação, tempo, e outras atividades para realizar, tive que dedicar minha semana para o trabalho de GSI (Gestão de Sistema de Informação)|Estudar sobre a API do paypal, e como fazer o fluxo de carrinho de compras da nossa loja virtual.|
 
 ## Semana 16 (02/06 ~ 08/06)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
@@ -130,7 +130,7 @@
 |Guilherme|Criei um terceiro ambiente C9, dessa vez com base NodeJS a fim de solucionar o problema que impedia de testar o front-end; criei e adaptei as telas de: login, criar demanda, confirmar doação, help e cadastrar doador; criação do modal confirmar-shared|||
 |Helen|[02~03]Remodelei a arquitetura do projeto, separando a lógica de montagem dos objetos e geral, da conversa com o banco; Implementei a convocação por e-mail; Resolvi os 'problemas' que o sonar estava apontando;[04] Integrei o desenvolvimento do projeto na branch de produção com a versão funcional e mais atual;[06]Resolvi uns conflitos do C9 e auxiliei o Guilherme também com o C9, porém no Front-end;[07]Iniciei a implementação do parte de endereços que atenderá a hemocentros e compras|Tempo|Trabalhar na loja virtual|
 |Landerson|Continuar a implementação de testes unitários e iniciar os testes de integração no back end|Dificuldade com framework de testes JEST||
-|Maria Luiza||||
+|Maria Luiza|[3] Pesquisando sobre API paypal; [4~5] Implementando a integração com a API de pagamento do paypal.|[6~7]Fiz um curso de "Visualização de dados na linguagem R", que durou o dia inteiro, oferecido pela empresa que faço estagio e não consegui dar andamento ao projeto nesses dias.|Pesquisar sobre API's de integração para pagamento via boleto, e dar andamento à implementação.|
 
 ## Semana 17 (09/06 ~ 15/06)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
@@ -138,4 +138,33 @@
 |Guilherme|Foi preciso estudar como o C9 funciona ao testar a aplicação. Após várias tentativas, o problema foi corrigido ao alterar o "ng serve" para "ng serve --host $IP --port $PORT --public-host $C9_HOSTNAM" em um arquivo no root da aplicação; Criação da tela de "Dúvidas Frequentes"; incorporação de elementos bootstrap no projeto (modais); estudo sobre CSS e a perspectiva que o mesmo da às páginas de dúvidas e em cima de elementos das novas páginas; Criação da pasta "Service" no root da aplicação a fim de agrupar os services da aplicação; primeira tentativa de criação dos seguintes serviços: "ConfirmarService", "DoacaoService", "DemandaService", "DoadorService"; Conversei com Landerson a fim de buscar uma comunicação mais clara com o heroku para a página de "confirmar doação"; corrigir a comunicação entre as páginas "confirmar doação", "doador", "demanda" e o heroku|Falta de tempo devido ao: Estágio; Questões médicas; Problemas domésticos (casa)||
 |Helen|[10]Tentei ajudar o Guilherme no front, porém precisei pedir ajuda ao Carlos Guilherme, membro de outro grupo;[11]Implementei rota de busca pelo cpf do doador;[13]Atualizei relações e atributos no banco de dados para trabalharmos com endereços. Me integrei com a equipe em relação das atividades do final de semana|Estou sem notebook temporariamente, sendo assim tenho que usar o tempo no LEDS para o projeto; E também alguns conflitos na comunicação.||
 |Landerson||||
+|Maria Luiza|[9~10] Pesquisando e iniciando a integração com a API de pagamento boleto fácil; [11] Implementei a funcionalidade de Modal que o Guilherme estava com dificuldade, e passei a ele o material que utilizei; [12] Reunião com o grupo, durante a aula, para validar a prioridade em realizar a guarda de rotas, me comprometi em priorizar essa parte ao em vez de terminar as funcionalidades de pagamento, que precisamos entregar em breve para a disciplina de Comércio Eletrônico. Durantes a noite comecei a assistir uns vídeos para implementar a guarda de rota; [13~14] Tentando implementar a guarda de rota.|Falta de tempo disponível para se dedicar ao projeto da maneira que eu gostaria. E muita preocupação com a entrega da primeira parte do TCC que devido ao projeto não pude me dedicar ao TCC da maneira que gostaria. (Acho que esse projeto está me ajudando muito a aprender sobre trabalho em equipe, aprender conceitos e aplicações que nunca vi antes, e eu gostaria que eu tivesse mais tempo para me dedicar à aprender muito mais e fazer um projeto mais elaborado)||
+
+
+## Semana 18 (16/06 ~ 22/06)
+|Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
+|---------|---------|---------|---------|
+|Guilherme||||
+|Helen||||
+|Landerson||||
 |Maria Luiza||||
+
+
+## Semana 19 (23/06 ~ 29/06)
+|Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
+|---------|---------|---------|---------|
+|Guilherme||||
+|Helen||||
+|Landerson||||
+|Maria Luiza||||
+
+
+## Semana 20 (30/06 ~ 05/06)
+|Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
+|---------|---------|---------|---------|
+|Guilherme||||
+|Helen||||
+|Landerson||||
+|Maria Luiza||||
+
+
