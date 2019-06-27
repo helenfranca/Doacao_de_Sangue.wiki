@@ -144,7 +144,7 @@
 ## Semana 18 (16/06 ~ 22/06)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme||||
+|Guilherme||Por questões médicas, precisei viajar na terça feira após o estágio, retornando apenas dia 23 pela manhã. ||
 |Helen||||
 |Landerson||||
 |Maria Luiza||||
@@ -153,7 +153,7 @@
 ## Semana 19 (23/06 ~ 29/06)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme||||
+|Guilherme|Estudo superficial sobre JQuery; implementação das páginas "Admin-hemocentro" e "Admin-Loja"; Estudo aprofundado sobre CSS para tornar aperfeiçoar as duas páginas recém criadas; Adaptar páginas de relatórios, criação de demandas, e confirmação de doação;|Sem internet em casa||
 |Helen||||
 |Landerson||||
 |Maria Luiza||||
