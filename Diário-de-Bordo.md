@@ -153,7 +153,7 @@
 ## Semana 19 (23/06 ~ 29/06)
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
-|Guilherme|Estudo superficial sobre JQuery; implementação das páginas "Admin-hemocentro" e "Admin-Loja"; Estudo aprofundado sobre CSS para tornar aperfeiçoar as duas páginas recém criadas; Adaptar páginas de relatórios, criação de demandas, e confirmação de doação;|Sem internet em casa||
+|Guilherme|Estudo superficial sobre JQuery; implementação das páginas "Admin-hemocentro" e "Admin-Loja"; Estudo aprofundado sobre CSS para aperfeiçoar as duas páginas recém criadas; Adaptar páginas de relatórios, criação de demandas, e confirmação de doação;|Sem internet em casa||
 |Helen||||
 |Landerson||||
 |Maria Luiza||||
