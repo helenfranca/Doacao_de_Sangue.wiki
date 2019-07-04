@@ -163,7 +163,7 @@
 |Integrante|O que fez?| Quais foram os impedimentos?| O que vai fazer?|
 |---------|---------|---------|---------|
 |Guilherme||||
-|Helen|Nessa última semana surgiu a necessidade e fui para o desenvolvimento do front-end ao lado da Malu; Desenvolvi o login, separando os papéis do sistema; Refatorei a barra de navegação do sistema; Resolvi problemas do CORS no back-end; Subi a aplicação front para o servidor - Heroku; Implementei as telas de perfil do usuário, do hemocentro e do sistema; Corrigi CodeSmells, Bugs e duplicações de código indicados pelo sonar.|"Perdi" quase dois dias para corrigir problemas no modal do sistema, porém consegui :); Pouco tempo para resolver problemas que surgiram no fim das implementações, em vista da quantidade deles (Não dormi mais de uma hora durante a noite essa semana); Problemas no deploy da aplicação;|Apresentar o sistema proposta às disciplinas.|
+|Helen|Nessa última semana surgiu a necessidade e fui para o desenvolvimento do front-end ao lado da Malu; Desenvolvi o login, cookies e sessão, separando os papéis do sistema; Refatorei a barra de navegação do sistema; Resolvi problemas do CORS no back-end; Subi a aplicação front para o servidor - Heroku; Implementei as telas de perfil do usuário, do hemocentro e do sistema; Corrigi CodeSmells, Bugs e duplicações de código indicados pelo sonar.|"Perdi" quase dois dias para corrigir problemas no modal do sistema, porém consegui :); Pouco tempo para resolver problemas que surgiram no fim das implementações, em vista da quantidade deles (Não dormi mais de uma hora durante a noite essa semana); Problemas no deploy da aplicação;|Apresentar/Entregar o sistema proposta às disciplinas.|
 |Landerson||||
 |Maria Luiza||||
 
