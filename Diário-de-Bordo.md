@@ -137,7 +137,7 @@
 |---------|---------|---------|---------|
 |Guilherme|Foi preciso estudar como o C9 funciona ao testar a aplicação. Após várias tentativas, o problema foi corrigido ao alterar o "ng serve" para "ng serve --host $IP --port $PORT --public-host $C9_HOSTNAM" em um arquivo no root da aplicação; Criação da tela de "Dúvidas Frequentes"; incorporação de elementos bootstrap no projeto (modais); estudo sobre CSS e a perspectiva que o mesmo da às páginas de dúvidas e em cima de elementos das novas páginas; Criação da pasta "Service" no root da aplicação a fim de agrupar os services da aplicação; primeira tentativa de criação dos seguintes serviços: "ConfirmarService", "DoacaoService", "DemandaService", "DoadorService"; Conversei com Landerson a fim de buscar uma comunicação mais clara com o heroku para a página de "confirmar doação"; corrigir a comunicação entre as páginas "confirmar doação", "doador", "demanda" e o heroku; Estudo sobre CORS|Falta de tempo devido ao: Estágio; Questões médicas; Problemas domésticos (casa)||
 |Helen|[10]Tentei ajudar o Guilherme no front, porém precisei pedir ajuda ao Carlos Guilherme, membro de outro grupo;[11]Implementei rota de busca pelo cpf do doador;[13]Atualizei relações e atributos no banco de dados para trabalharmos com endereços. Me integrei com a equipe em relação das atividades do final de semana|Estou sem notebook temporariamente, sendo assim tenho que usar o tempo no LEDS para o projeto; E também alguns conflitos na comunicação.|Fazer atividades de PD1 que estão mega atrasadas|
-|Landerson||||
+|Landerson|Tentando terminar a autenticação via Google, implementação de interceptadores de requisição no front-end|Pouco conhecimento da tecnologia e frameworks||
 |Maria Luiza|[09 ~ 10]Pesquisando e iniciando a integração com a API de pagamento boleto fácil; [11] Implementei a funcionalidade de Modal que o Guilherme estava com dificuldade, e passei a ele o material que utilizei para ajuda-lo; [12] Reunião com o grupo, durante a aula, para validar a prioridade em realizar a guarda de rotas, me comprometi em priorizar essa parte ao em vez de terminar as funcionalidades de pagamento, que precisamos entregar em breve para a disciplina de Comércio Eletrônico. Durantes a noite comecei a assistir uns vídeos para implementar a guarda de rota; [13~14] Tentando implementar a guarda de rota.|Falta de tempo disponível para se dedicar ao projeto da maneira que eu gostaria. E muita preocupação com a entrega da primeira parte do TCC que devido ao projeto não pude me dedicar ao TCC da maneira que gostaria. (Acho que esse projeto está me ajudando muito a aprender sobre trabalho em equipe, aprender conceitos e aplicações que nunca vi antes, e eu gostaria que eu tivesse mais tempo para me dedicar à aprender muito mais e fazer um projeto mais elaborado)||
 
 
@@ -146,7 +146,7 @@
 |---------|---------|---------|---------|
 |Guilherme||Por questões médicas, precisei viajar na terça feira após o estágio, retornando apenas dia 23 pela manhã. ||
 |Helen|Fiz algumas alterações nos relacionamentos do banco, entre hemocentro, horários e dias de funcionamento. |Tive entrega de PD1 para fazer e por isso não consegui mexer muito no sistema. Obs.: Usei a maior parte do meu tempo no desenvolvimento do sistema e deixei atividades de PD1 de lado, por isso nessa semana precisei dar esse gás na disciplina.|Me atualizar com a equipe em relação as atividades.|
-|Landerson||||
+|Landerson|Semana em que não puder contribuir muito para o projeto por conta da disciplina de PD1 e entrega parcial do TCC para o orientador|Tive que gastar meu tempo terminando as entregas parciais do TCC||
 |Maria Luiza||||
 
 
@@ -155,7 +155,7 @@
 |---------|---------|---------|---------|
 |Guilherme|Estudo superficial sobre JQuery; implementação das páginas "Admin-hemocentro" e "Admin-Loja"; Estudo aprofundado sobre CSS para aperfeiçoar as duas páginas recém criadas; Adaptar páginas de relatórios, criação de demandas, e confirmação de doação; Criar página administrativa para do sistema|Sem internet em casa||
 |Helen|Me reuni com o grupo no Leds, na terça-feira[25], para fazer um levantamento do que restava para finalizarmos o projeto; No resto da semana implementei rotas relacionadas ao hemocentro e alterei relações no banco; Na reunião que fizemos dia 25, decidimos que eu iria para o frontend ajudar a Malu, para que desse para entregar o que havia sido proposto. No sábado[29] nos reunimos no leds novamente para desenvolver e comunicar melhor as atividades;|Problemas com membro do grupo se agravou e precisei ficar no frontend, além de finalizar algumas funções do backend|Implementar as mudanças indentificadas no sistema|
-|Landerson||||
+|Landerson|Implementação da verificação do token do usuário para permitir requisições à API REST, ajustes em rotas para se adequar a necessidade do front-end|Pouco conhecimento em como funciona as requisições HTTP||
 |Maria Luiza||||
 
 
@@ -164,6 +164,6 @@
 |---------|---------|---------|---------|
 |Guilherme||||
 |Helen|Nessa última semana surgiu a necessidade e fui para o desenvolvimento do front-end ao lado da Malu; Desenvolvi o login, cookies e sessão, separando os papéis do sistema; Refatorei a barra de navegação do sistema; Resolvi problemas do CORS no back-end; Subi a aplicação front para o servidor - Heroku; Implementei as telas de perfil do usuário, do hemocentro e do sistema; Corrigi CodeSmells, Bugs e duplicações de código indicados pelo sonar.|"Perdi" quase dois dias para corrigir problemas no modal do sistema, porém consegui :); Pouco tempo para resolver problemas que surgiram no fim das implementações, em vista da quantidade deles (Não dormi mais de uma hora durante a noite essa semana); Problemas no deploy da aplicação;|Apresentar/Entregar o sistema proposta às disciplinas.|
-|Landerson||||
+|Landerson|Implementação de máscaras no front-end, correção de funcionalidades que estavam gravando informações incorretas no banco desenvolvimento do relatório produtos mais vendidos|Nenhuma||
 |Maria Luiza||||
 
